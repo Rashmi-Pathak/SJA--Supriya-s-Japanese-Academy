@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F4EC" />
+      <stop offset="100%" stop-color="#E8DED0" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg2)" />
+  <!-- Tranquil Garden Hills -->
+  <path d="M0 300 Q150 265 320 295 T600 280 L600 420 L0 420 Z" fill="#89927A" fill-opacity="0.25" />
+  <!-- Traditional Kyoto Wooden Pavilion -->
+  <g transform="translate(150, 125)">
+    <path d="M20 75 Q150 35 280 75 L305 92 L-5 92 Z" fill="#282523" fill-opacity="0.82" />
+    <rect x="35" y="92" width="230" height="95" fill="#FFFDF9" stroke="#282523" stroke-opacity="0.35" stroke-width="2" />
+    <!-- Shoji grid -->
+    <line x1="95" y1="92" x2="95" y2="187" stroke="#282523" stroke-opacity="0.25" stroke-width="2" />
+    <line x1="150" y1="92" x2="150" y2="187" stroke="#282523" stroke-opacity="0.25" stroke-width="2" />
+    <line x1="205" y1="92" x2="205" y2="187" stroke="#282523" stroke-opacity="0.25" stroke-width="2" />
+    <line x1="35" y1="138" x2="265" y2="138" stroke="#282523" stroke-opacity="0.2" stroke-width="1.5" />
+    <!-- Veranda -->
+    <rect x="20" y="187" width="260" height="14" fill="#B79A68" fill-opacity="0.55" />
+  </g>
+  <!-- Stone Lantern (Toro) -->
+  <g transform="translate(95, 240)" fill="#89927A" fill-opacity="0.72">
+    <path d="M8 22 L28 10 L48 22 Z" />
+    <rect x="18" y="22" width="20" height="18" fill="#FFFDF9" stroke="#89927A" stroke-width="2" />
+    <rect x="22" y="40" width="12" height="32" />
+    <rect x="14" y="72" width="28" height="10" rx="2" />
+  </g>
+  <!-- Stepping stones -->
+  <ellipse cx="260" cy="365" rx="28" ry="9" fill="#89927A" fill-opacity="0.35" />
+  <ellipse cx="345" cy="382" rx="34" ry="10" fill="#89927A" fill-opacity="0.3" />
+  <ellipse cx="440" cy="362" rx="24" ry="8" fill="#89927A" fill-opacity="0.32" />
+</svg>
