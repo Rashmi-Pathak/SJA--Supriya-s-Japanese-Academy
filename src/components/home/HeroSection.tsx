@@ -26,10 +26,10 @@ export function HeroSection() {
         <img
           src={IMAGES.japan.heroLandscape.src}
           alt=""
-          className="h-full w-full object-cover object-center opacity-85"
+          className="h-full w-full object-cover object-center opacity-100"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-washi/95 via-washi/70 to-washi/20" />
-        <div className="absolute inset-0 bg-gradient-to-t from-washi/55 via-transparent to-washi/30" />
+        <div className="absolute inset-0 bg-gradient-to-r from-washi/75 via-washi/35 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-washi/30 via-transparent to-washi/15" />
       </div>
 
       {/* Delicate Top-Left Sakura Branch */}
