@@ -48,9 +48,10 @@ export const SITE_CONFIG = {
     learningModes: ["Online Live Classes", "Offline Classroom Sessions"],
   },
   social: {
-    instagram: "https://www.instagram.com/",
+    instagram:
+      "https://www.instagram.com/supriyasjapacademy?bqrl=aWpnc2t6OW11M2l3&utm_source=qr",
     youtube: "https://www.youtube.com/",
-    facebook: "https://www.facebook.com/",
+    facebook: "https://www.facebook.com/share/1CPRAc4ZHC/?mibextid=wwXIfr",
   },
   /**
    * Existing website figures displayed on supriyasjapacademy.com.
