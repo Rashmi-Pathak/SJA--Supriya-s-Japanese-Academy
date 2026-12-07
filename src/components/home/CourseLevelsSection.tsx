@@ -45,25 +45,14 @@ export function CourseLevelsSection() {
                   className="group flex h-full flex-col overflow-hidden rounded-sm border border-border-warm bg-soft-white shadow-sm transition-shadow duration-300 hover:border-crimson/35 hover:shadow-lg"
                 >
                   {/* Illustration */}
-                  <div className="relative aspect-[4/3] overflow-hidden bg-paper border-b border-border-warm">
+                  <div className="relative aspect-[16/10] overflow-hidden bg-paper border-b border-border-warm">
                     <img
                       src={course.image}
                       alt={course.imageAlt}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                     />
-                    {/* Oversized Level Number */}
-                    <div className="absolute left-3.5 top-2.5 flex items-baseline gap-1.5">
-                      <span className="font-serif text-3xl font-semibold leading-none text-ink drop-shadow-sm">
-                        {course.level}
-                      </span>
-                      <JapaneseText
-                        jp={course.japaneseLabel}
-                        en={course.japaneseMeaning}
-                        className="text-[10px] font-medium text-ink/70"
-                      />
-                    </div>
                     {/* Hover Stamp */}
-                    <div className="absolute right-2.5 top-2.5 opacity-85 transition-transform duration-300 group-hover:scale-110">
+                    <div className="absolute right-2.5 top-2.5 opacity-90 transition-transform duration-300 group-hover:scale-110">
                       <JapaneseStamp text={course.level} size="sm" variant="solid" />
                     </div>
                   </div>
@@ -71,9 +60,16 @@ export function CourseLevelsSection() {
                   {/* Card Body */}
                   <div className="flex flex-1 flex-col justify-between p-4">
                     <div>
-                      <span className="font-label text-[10px] font-semibold uppercase tracking-[0.14em] text-crimson">
-                        {course.stageLabel}
-                      </span>
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-label text-[10px] font-semibold uppercase tracking-[0.14em] text-crimson">
+                          {course.stageLabel}
+                        </span>
+                        <JapaneseText
+                          jp={course.japaneseLabel}
+                          en={course.japaneseMeaning}
+                          className="text-[10px] text-ink/65"
+                        />
+                      </div>
                       <h3 className="mt-1 font-serif text-xl font-medium text-ink group-hover:text-crimson transition-colors">
                         {course.title.replace(`JLPT ${course.level} — `, "")}
                       </h3>

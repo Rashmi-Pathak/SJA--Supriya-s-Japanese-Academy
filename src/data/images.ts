@@ -25,27 +25,27 @@ export const IMAGES = {
   },
   courses: {
     n5: {
-      src: "/images/courses/n5-torii-sakura.svg",
-      alt: "Traditional vermilion torii gate framed by sakura blossoms representing JLPT N5",
+      src: "/images/courses/n5.jpg",
+      alt: "JLPT N5 Complete Beginner course visual with Mount Fuji, torii gate, and sakura",
     },
     n4: {
-      src: "/images/courses/n4-kyoto-pagoda.svg",
-      alt: "Traditional Kyoto wooden pagoda with cherry blossoms representing JLPT N4",
+      src: "/images/courses/n4.jpg",
+      alt: "JLPT N4 Elementary Japanese course visual with Kyoto pagoda and Mount Fuji",
     },
     n3: {
-      src: "/images/courses/n3-tokyo-fuji.svg",
-      alt: "Tokyo skyline with Mount Fuji at dawn representing JLPT N3",
+      src: "/images/courses/n3.jpg",
+      alt: "JLPT N3 Intermediate Japanese course visual with Tokyo skyline and Mount Fuji",
     },
     n2: {
-      src: "/images/courses/n2-kyoto-garden.svg",
-      alt: "Traditional Kyoto architecture and moss garden representing JLPT N2",
+      src: "/images/courses/n2.jpg",
+      alt: "JLPT N2 Upper-Intermediate course visual with Kyoto temple and sakura",
     },
     n1: {
-      src: "/images/courses/n1-kyoto-shrine.svg",
-      alt: "Traditional Japanese shrine and mountain silhouette representing JLPT N1",
+      src: "/images/courses/n1.jpg",
+      alt: "JLPT N1 Advanced Mastery course visual with Kinkaku-ji pavilion and Mount Fuji",
     },
     customized: {
-      src: "/images/courses/n2-kyoto-garden.svg",
+      src: "/images/courses/n2.jpg",
       alt: "Serene Japanese architectural study space for customized learning",
     },
   },

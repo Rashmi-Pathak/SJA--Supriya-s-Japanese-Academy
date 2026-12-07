@@ -10,40 +10,33 @@ interface JapaneseTextProps {
 }
 
 /**
- * Displays Japanese editorial text that reveals its literal English translation
- * on hover, keyboard focus, or tap on mobile.
+ * Displays Japanese editorial text that swaps in-place to its literal English
+ * translation on hover, keyboard focus, or tap on mobile, preserving the exact
+ * font style and color.
  */
 export function JapaneseText({ jp, en, className }: JapaneseTextProps) {
-  const [open, setOpen] = useState(false);
+  const [translated, setTranslated] = useState(false);
 
   return (
     <span
       tabIndex={0}
       role="button"
-      aria-label={`${jp} (${en})`}
-      onMouseEnter={() => setOpen(true)}
-      onMouseLeave={() => setOpen(false)}
-      onFocus={() => setOpen(true)}
-      onBlur={() => setOpen(false)}
+      aria-label={`${jp} — ${en}`}
+      onMouseEnter={() => setTranslated(true)}
+      onMouseLeave={() => setTranslated(false)}
+      onFocus={() => setTranslated(true)}
+      onBlur={() => setTranslated(false)}
       onClick={(e) => {
         e.preventDefault();
         e.stopPropagation();
-        setOpen((prev) => !prev);
+        setTranslated((prev) => !prev);
       }}
       className={cn(
-        "relative inline-block cursor-help font-jp border-b border-dotted border-crimson/40 transition-colors hover:text-crimson focus:outline-none focus:text-crimson",
+        "inline-block cursor-pointer font-jp transition-opacity duration-200 focus:outline-none",
         className
       )}
     >
-      {jp}
-      {open && (
-        <span
-          role="tooltip"
-          className="pointer-events-none absolute bottom-full left-1/2 z-50 mb-2 -translate-x-1/2 whitespace-nowrap rounded-sm border border-border-warm bg-charcoal px-2.5 py-1 font-sans text-[11px] font-normal tracking-normal text-soft-white shadow-lg"
-        >
-          {en}
-        </span>
-      )}
+      {translated ? en : jp}
     </span>
   );
 }
