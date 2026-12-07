@@ -106,6 +106,8 @@ export default function GalleryPage() {
     <>
       <PageHeader
         label="Academy Gallery"
+        japaneseLabel="ギャラリー"
+        japaneseMeaning="Gallery"
         title="Moments at Supriya's Japanese Academy."
         description="Classroom sessions, JLPT celebrations, cultural workshops, and stage recognition moments."
       />

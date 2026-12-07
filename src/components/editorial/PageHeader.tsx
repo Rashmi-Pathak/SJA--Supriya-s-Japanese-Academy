@@ -1,10 +1,12 @@
 import { EditorialDivider, SectionLabel } from "./EditorialPrimitives";
+import { JapaneseText } from "./JapaneseText";
 import { SakuraDecoration } from "./SakuraDecoration";
 import { PaperTexture } from "./PaperTexture";
 
 interface PageHeaderProps {
   label: string;
   japaneseLabel?: string;
+  japaneseMeaning?: string;
   title: string;
   description: string;
 }
@@ -12,6 +14,7 @@ interface PageHeaderProps {
 export function PageHeader({
   label,
   japaneseLabel,
+  japaneseMeaning,
   title,
   description,
 }: PageHeaderProps) {
@@ -25,7 +28,15 @@ export function PageHeader({
             {japaneseLabel && (
               <>
                 <span className="h-px w-6 bg-crimson/40" />
-                <span className="font-jp text-xs text-ink/65">{japaneseLabel}</span>
+                {japaneseMeaning ? (
+                  <JapaneseText
+                    jp={japaneseLabel}
+                    en={japaneseMeaning}
+                    className="text-xs text-ink/70"
+                  />
+                ) : (
+                  <span className="font-jp text-xs text-ink/65">{japaneseLabel}</span>
+                )}
               </>
             )}
           </div>

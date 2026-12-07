@@ -17,6 +17,8 @@ export default function ContactPage() {
     <>
       <PageHeader
         label="Contact Us"
+        japaneseLabel="お問い合わせ"
+        japaneseMeaning="Contact / Enquiries"
         title="We Would Love to Hear From You."
         description="Reach out for batch schedules, trial class enquiries, customized courses, or offline classroom location details."
       />

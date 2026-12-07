@@ -9,6 +9,7 @@ import {
   JapaneseStamp,
   SectionLabel,
 } from "@/components/editorial/EditorialPrimitives";
+import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { SakuraDecoration } from "@/components/editorial/SakuraDecoration";
 import { IMAGES } from "@/data/images";
 
@@ -48,11 +49,13 @@ export function HeroSection() {
               transition={{ duration: 0.5 }}
               className="flex flex-wrap items-center gap-3"
             >
-              <SectionLabel>A New World Awaits — Together</SectionLabel>
+              <JapaneseText
+                jp="日本語から、未来へ。"
+                en="From Japanese, toward the future."
+                className="text-sm sm:text-base font-medium tracking-wider text-crimson"
+              />
               <span className="h-px w-8 bg-crimson/40" />
-              <span className="font-jp text-xs font-medium tracking-wider text-ink/65">
-                日本語
-              </span>
+              <SectionLabel>Supriya&apos;s Japanese Academy</SectionLabel>
             </motion.div>
 
             <div className="space-y-1.5 sm:space-y-2">
@@ -152,6 +155,16 @@ export function HeroSection() {
                   alt={IMAGES.founder.heroPortrait.alt}
                   className="aspect-[4/5] w-full rounded-sm object-cover object-top"
                 />
+
+                {/* Vertical Japanese Typography Accent */}
+                <div className="hidden sm:flex absolute -right-8 top-8 flex-col items-center gap-3">
+                  <JapaneseText
+                    jp="日本語でつながる未来"
+                    en="A future connected through Japanese"
+                    className="writing-vertical-jp text-sm tracking-[0.3em] text-ink/70 border-b-0"
+                  />
+                  <span aria-hidden="true" className="h-10 w-px bg-crimson/40" />
+                </div>
               </div>
 
               {/* Caption Strip below portrait */}

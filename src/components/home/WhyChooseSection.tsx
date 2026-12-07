@@ -13,6 +13,7 @@ import {
   EditorialDivider,
   SectionLabel,
 } from "@/components/editorial/EditorialPrimitives";
+import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
 import { IMAGES } from "@/data/images";
 
@@ -70,9 +71,11 @@ export function WhyChooseSection() {
               <div>
                 <div className="flex items-center justify-between">
                   <Compass className="h-5 w-5 text-crimson" />
-                  <span className="font-label text-[10px] font-semibold uppercase tracking-wider text-ink/50">
-                    Step-by-step
-                  </span>
+                  <JapaneseText
+                    jp="段階的学習"
+                    en="Step-by-step learning"
+                    className="text-xs text-ink/60"
+                  />
                 </div>
                 <h3 className="mt-4 font-serif text-2xl font-medium text-ink">
                   Structured JLPT N5–N1 Learning
@@ -103,9 +106,11 @@ export function WhyChooseSection() {
               <div>
                 <div className="flex items-center justify-between">
                   <MessageSquareText className="h-5 w-5 text-crimson" />
-                  <span className="font-label text-[10px] font-semibold uppercase tracking-wider text-ink/50">
-                    Real-world fluency
-                  </span>
+                  <JapaneseText
+                    jp="実践会話"
+                    en="Practical conversation"
+                    className="text-xs text-ink/60"
+                  />
                 </div>
                 <h3 className="mt-4 font-serif text-2xl font-medium text-ink">
                   Practical Japanese Communication

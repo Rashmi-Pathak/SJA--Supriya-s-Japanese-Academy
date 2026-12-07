@@ -21,6 +21,8 @@ export default function AboutPage() {
     <>
       <PageHeader
         label="About the Academy"
+        japaneseLabel="アカデミーについて"
+        japaneseMeaning="About the academy"
         title="A Sanctuary for Japanese Learning Since 2014."
         description={SITE_CONFIG.founder.intro}
       />

@@ -21,6 +21,8 @@ export default function AdmissionsPage() {
     <>
       <PageHeader
         label="Admissions & Trial Classes"
+        japaneseLabel="入学案内・体験レッスン"
+        japaneseMeaning="Admissions & trial lessons"
         title="Begin Your Japanese Journey."
         description="Explore our available levels, online and offline learning modes, and submit your enquiry for upcoming batches or a trial session."
       />

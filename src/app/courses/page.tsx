@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/editorial/PageHeader";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
 import { JapaneseStamp } from "@/components/editorial/EditorialPrimitives";
+import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { COURSES } from "@/data/courses";
 
 export const metadata: Metadata = {
@@ -18,6 +19,8 @@ export default function CoursesOverviewPage() {
     <>
       <PageHeader
         label="Courses Offered"
+        japaneseLabel="コース案内"
+        japaneseMeaning="Course guide"
         title="Find Your Japanese Learning Path."
         description="Structured progression from your very first Hiragana characters to advanced JLPT N1 mastery, plus tailored customized courses."
       />
@@ -52,9 +55,11 @@ export default function CoursesOverviewPage() {
                       <span className="font-serif text-3xl font-semibold text-crimson">
                         {course.level}
                       </span>
-                      <span className="font-jp text-xs text-ink/60">
-                        {course.japaneseLabel}
-                      </span>
+                      <JapaneseText
+                        jp={course.japaneseLabel}
+                        en={course.japaneseMeaning}
+                        className="text-xs text-ink/65"
+                      />
                       <span className="rounded-sm bg-paper px-2.5 py-0.5 font-label text-[10px] font-semibold uppercase tracking-wider text-ink/75">
                         {course.stageLabel}
                       </span>

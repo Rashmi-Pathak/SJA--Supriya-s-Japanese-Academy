@@ -6,6 +6,7 @@ import {
   EditorialDivider,
   SectionLabel,
 } from "@/components/editorial/EditorialPrimitives";
+import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { SakuraDecoration } from "@/components/editorial/SakuraDecoration";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import {
@@ -63,7 +64,15 @@ export default function AchievementsPage() {
       {/* Header */}
       <header className="relative z-10 mx-auto max-w-7xl px-4 pt-12 pb-4 sm:px-6 lg:px-8 lg:pt-16">
         <div className="max-w-3xl space-y-3">
-          <SectionLabel>Student Achievements</SectionLabel>
+          <div className="flex flex-wrap items-center gap-3">
+            <SectionLabel>Student Achievements</SectionLabel>
+            <span className="h-px w-6 bg-crimson/40" />
+            <JapaneseText
+              jp="合格・受賞実績"
+              en="Exam passes & awards"
+              className="text-xs text-ink/70"
+            />
+          </div>
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight text-ink">
             Our Students, Our Pride.
           </h1>

@@ -7,6 +7,7 @@ import {
   JapaneseStamp,
   SectionLabel,
 } from "@/components/editorial/EditorialPrimitives";
+import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { SakuraDecoration } from "@/components/editorial/SakuraDecoration";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
 import { IMAGES } from "@/data/images";
@@ -46,9 +47,13 @@ export function FounderSection() {
             <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight text-ink">
               Meet {SITE_CONFIG.founder.name}.
             </h2>
-            <p className="font-serif text-xl italic text-crimson/90">
-              A new language brings a new perspective.
-            </p>
+            <div>
+              <JapaneseText
+                jp="言葉が変わると、世界が変わる。"
+                en="When words change, the world changes."
+                className="text-lg text-crimson/90"
+              />
+            </div>
             <EditorialDivider accent className="max-w-sm" />
 
             <div className="space-y-4 text-base sm:text-lg leading-relaxed text-ink/80">

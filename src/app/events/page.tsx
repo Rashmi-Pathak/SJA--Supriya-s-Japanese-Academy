@@ -54,6 +54,8 @@ export default function EventsPage() {
     <>
       <PageHeader
         label="Events & Workshops"
+        japaneseLabel="イベント・文化体験"
+        japaneseMeaning="Events & cultural experiences"
         title="Learn. Participate. Experience Japan."
         description="Cultural celebrations, Japanese calligraphy and workshops, stage performances, and formal recognition gatherings."
       />

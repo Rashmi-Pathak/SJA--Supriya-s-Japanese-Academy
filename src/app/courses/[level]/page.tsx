@@ -59,6 +59,8 @@ export default async function CourseDetailPage({
     <>
       <PageHeader
         label={`Course · ${course.stageLabel}`}
+        japaneseLabel={course.japaneseLabel}
+        japaneseMeaning={course.japaneseMeaning}
         title={course.title}
         description={course.fullDescription}
       />

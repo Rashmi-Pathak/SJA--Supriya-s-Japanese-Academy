@@ -24,6 +24,8 @@ export default function FounderPage() {
     <>
       <PageHeader
         label="Profile of the Founder"
+        japaneseLabel="創設者プロフィール"
+        japaneseMeaning="Founder profile"
         title={`Meet ${SITE_CONFIG.founder.name}.`}
         description={SITE_CONFIG.founder.role}
       />

@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ArrowRight, Award, Maximize2 } from "lucide-react";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { SectionLabel } from "@/components/editorial/EditorialPrimitives";
+import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
 import {
   Dialog,
@@ -62,7 +63,15 @@ export function AchievementsPreviewSection() {
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <ScrollReveal className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl space-y-3">
-            <SectionLabel>Milestones & Recognition</SectionLabel>
+            <div className="flex items-center gap-2">
+              <SectionLabel>Milestones</SectionLabel>
+              <span className="text-crimson/50">·</span>
+              <JapaneseText
+                jp="実績と誇り"
+                en="Achievements and pride"
+                className="text-xs text-crimson"
+              />
+            </div>
             <h2 className="font-serif text-4xl sm:text-5xl font-medium tracking-tight text-ink">
               Our Students, Our Pride.
             </h2>

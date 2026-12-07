@@ -4,6 +4,7 @@ export interface CourseItem {
   slug: "n5" | "n4" | "n3" | "n2" | "n1" | "customized";
   level: string;
   japaneseLabel: string;
+  japaneseMeaning: string;
   title: string;
   stageLabel: string;
   shortDescription: string;
@@ -32,7 +33,8 @@ export const COURSES: CourseItem[] = [
   {
     slug: "n5",
     level: "N5",
-    japaneseLabel: "Beginner",
+    japaneseLabel: "初級 · 入門",
+    japaneseMeaning: "Beginner · Introduction",
     title: "JLPT N5 — Complete Beginner",
     stageLabel: "Start Here",
     shortDescription:
@@ -88,7 +90,8 @@ export const COURSES: CourseItem[] = [
   {
     slug: "n4",
     level: "N4",
-    japaneseLabel: "Elementary",
+    japaneseLabel: "初級 · 基礎",
+    japaneseMeaning: "Beginner · Foundation",
     title: "JLPT N4 — Elementary Japanese",
     stageLabel: "Build Foundation",
     shortDescription:
@@ -138,7 +141,8 @@ export const COURSES: CourseItem[] = [
   {
     slug: "n3",
     level: "N3",
-    japaneseLabel: "Intermediate",
+    japaneseLabel: "中級 · 実践",
+    japaneseMeaning: "Intermediate · Practical",
     title: "JLPT N3 — Intermediate Japanese",
     stageLabel: "Independent Use",
     shortDescription:
@@ -183,7 +187,8 @@ export const COURSES: CourseItem[] = [
   {
     slug: "n2",
     level: "N2",
-    japaneseLabel: "Upper-Intermediate",
+    japaneseLabel: "中上級 · 応用",
+    japaneseMeaning: "Upper-Intermediate · Applied",
     title: "JLPT N2 — Upper-Intermediate",
     stageLabel: "Advanced Fluency",
     shortDescription:
@@ -228,7 +233,8 @@ export const COURSES: CourseItem[] = [
   {
     slug: "n1",
     level: "N1",
-    japaneseLabel: "Advanced",
+    japaneseLabel: "上級 · 熟達",
+    japaneseMeaning: "Advanced · Mastery",
     title: "JLPT N1 — Advanced Mastery",
     stageLabel: "Mastery Level",
     shortDescription:
@@ -273,7 +279,8 @@ export const COURSES: CourseItem[] = [
   {
     slug: "customized",
     level: "Custom",
-    japaneseLabel: "Tailored",
+    japaneseLabel: "個別 · 目的別",
+    japaneseMeaning: "Individual · Goal-oriented",
     title: "Customized Japanese Courses",
     stageLabel: "Tailored Path",
     shortDescription:

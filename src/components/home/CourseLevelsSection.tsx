@@ -6,6 +6,7 @@ import {
   JapaneseStamp,
   SectionLabel,
 } from "@/components/editorial/EditorialPrimitives";
+import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
 import { COURSES } from "@/data/courses";
 
@@ -55,9 +56,11 @@ export function CourseLevelsSection() {
                       <span className="font-serif text-3xl font-semibold leading-none text-ink drop-shadow-sm">
                         {course.level}
                       </span>
-                      <span className="font-label text-[10px] font-medium uppercase tracking-wider text-ink/65">
-                        {course.japaneseLabel}
-                      </span>
+                      <JapaneseText
+                        jp={course.japaneseLabel}
+                        en={course.japaneseMeaning}
+                        className="text-[10px] font-medium text-ink/70"
+                      />
                     </div>
                     {/* Hover Stamp */}
                     <div className="absolute right-2.5 top-2.5 opacity-85 transition-transform duration-300 group-hover:scale-110">
