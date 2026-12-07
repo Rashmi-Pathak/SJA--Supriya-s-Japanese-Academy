@@ -143,7 +143,7 @@ export default function FounderPage() {
             ))}
           </div>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 max-w-3xl">
+          <div className="mx-auto grid max-w-3xl grid-cols-1 gap-6 sm:grid-cols-2">
             {SJA_IMAGES.founder.certificateDocuments.map((doc) => (
               <figure
                 key={doc.src}
