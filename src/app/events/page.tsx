@@ -86,13 +86,13 @@ export default function EventsPage() {
                 key={event.id}
                 className="overflow-hidden rounded-sm border border-border-warm bg-soft-white p-3 sm:p-4 shadow-sm"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm bg-paper">
+                <div className="relative aspect-square w-full overflow-hidden rounded-sm bg-paper">
                   <Image
                     src={event.asset.src}
                     alt={event.asset.alt}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover object-center"
+                    className="object-cover object-top"
                   />
                 </div>
               </div>

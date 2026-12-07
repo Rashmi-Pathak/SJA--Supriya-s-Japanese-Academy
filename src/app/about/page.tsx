@@ -74,7 +74,7 @@ export default function AboutPage() {
                     alt={photo.alt}
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </div>
                 {photo.caption && (

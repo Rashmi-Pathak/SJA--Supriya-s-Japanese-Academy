@@ -97,13 +97,13 @@ export function AchievementsPreviewSection() {
               onClick={() => setSelected(featured)}
               className="group relative flex h-full w-full flex-col overflow-hidden rounded-sm border border-border-warm bg-soft-white p-4 text-left shadow-sm transition-all hover:border-crimson/40 hover:shadow-md"
             >
-              <div className="relative aspect-[16/11] w-full overflow-hidden rounded-sm bg-paper">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm bg-paper">
                 <Image
                   src={featured.asset.src}
                   alt={featured.asset.alt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />
                 <span className="absolute right-3 top-3 rounded-full bg-soft-white/90 p-2 text-ink shadow-sm opacity-0 transition-opacity group-hover:opacity-100">
                   <Maximize2 className="h-4 w-4 text-crimson" />

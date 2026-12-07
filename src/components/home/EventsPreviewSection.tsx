@@ -83,7 +83,7 @@ export function EventsPreviewSection() {
             const colSpan =
               idx === 0 || idx === 3 ? "md:col-span-7" : "md:col-span-5";
             const aspectClass =
-              idx === 0 || idx === 3 ? "aspect-[16/10]" : "aspect-[4/3]";
+              idx === 0 || idx === 3 ? "aspect-[4/3]" : "aspect-square";
             return (
               <ScrollReveal key={event.title} delay={idx * 0.08} className={colSpan}>
                 <div className="group flex h-full flex-col overflow-hidden rounded-sm border border-border-warm bg-soft-white p-3 sm:p-4 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md">
@@ -95,7 +95,7 @@ export function EventsPreviewSection() {
                       alt={event.asset.alt}
                       fill
                       sizes="(max-width: 768px) 100vw, 55vw"
-                      className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                      className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>
                 </div>
