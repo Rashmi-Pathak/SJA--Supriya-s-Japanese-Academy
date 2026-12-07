@@ -169,14 +169,6 @@ export default function GalleryPage() {
                       <Maximize2 className="h-4 w-4 text-crimson" />
                     </span>
                   </div>
-                  <div className="mt-3 px-1">
-                    <span className="font-label text-[10px] font-semibold uppercase tracking-wider text-crimson">
-                      {item.category}
-                    </span>
-                    <p className="mt-0.5 text-sm font-medium text-ink">
-                      {item.title}
-                    </p>
-                  </div>
                 </button>
               ))}
             </div>

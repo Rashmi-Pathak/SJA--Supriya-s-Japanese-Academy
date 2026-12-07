@@ -64,7 +64,7 @@ export default function AboutPage() {
           {/* Classroom & Teaching Environment Gallery */}
           <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-3">
             {SJA_IMAGES.about.classroomGallery.map((photo) => (
-              <figure
+              <div
                 key={photo.src}
                 className="overflow-hidden rounded-sm border border-border-warm bg-soft-white p-3 shadow-sm"
               >
@@ -77,12 +77,7 @@ export default function AboutPage() {
                     className="object-cover object-top"
                   />
                 </div>
-                {photo.caption && (
-                  <figcaption className="mt-2.5 text-xs font-medium text-ink/75">
-                    {photo.caption}
-                  </figcaption>
-                )}
-              </figure>
+              </div>
             ))}
           </div>
         </section>
@@ -133,7 +128,7 @@ export default function AboutPage() {
 
             <div className="lg:col-span-5 grid grid-cols-2 gap-4">
               {SJA_IMAGES.about.historicalArchive.map((photo) => (
-                <figure
+                <div
                   key={photo.src}
                   className="overflow-hidden rounded-sm border border-border-warm bg-soft-white p-2.5 shadow-sm"
                 >
@@ -146,12 +141,7 @@ export default function AboutPage() {
                       className="object-cover object-top"
                     />
                   </div>
-                  {photo.caption && (
-                    <figcaption className="mt-2 text-[11px] text-ink/70">
-                      {photo.caption}
-                    </figcaption>
-                  )}
-                </figure>
+                </div>
               ))}
             </div>
           </div>
