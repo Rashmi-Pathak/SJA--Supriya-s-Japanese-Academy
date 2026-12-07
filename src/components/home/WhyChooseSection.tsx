@@ -33,13 +33,13 @@ export function WhyChooseSection() {
 
         {/* Asymmetrical 6-Block Bento Grid */}
         <div className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-12">
-          {/* Block 1 (Large): Experienced Educator + Teaching Photo */}
+          {/* Block 1 (Large): Experienced Educator + Classroom Photo */}
           <ScrollReveal className="md:col-span-7 rounded-sm border border-border-warm bg-soft-white p-5 sm:p-6 shadow-sm flex flex-col justify-between gap-5">
             <div className="overflow-hidden rounded-sm border border-border-warm bg-paper">
               <img
-                src={IMAGES.founder.teachingClassroom.src}
-                alt={IMAGES.founder.teachingClassroom.alt}
-                className="aspect-[16/10] w-full object-cover object-top"
+                src={IMAGES.academy.classroomScene.src}
+                alt={IMAGES.academy.classroomScene.alt}
+                className="aspect-[16/10] w-full object-cover object-center"
               />
             </div>
             <div className="space-y-2">

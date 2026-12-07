@@ -31,23 +31,12 @@ export default function FounderPage() {
       <PaperTexture variant="ivory" className="border-b border-border-warm">
         <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
+            <div className="lg:col-span-5 lg:sticky lg:top-28">
               <div className="rounded-sm border border-border-warm bg-soft-white p-3 shadow-md">
                 <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm">
                   <Image
                     src={IMAGES.founder.editorialPortrait.src}
                     alt={IMAGES.founder.editorialPortrait.alt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 40vw"
-                    className="object-cover object-top"
-                  />
-                </div>
-              </div>
-              <div className="rounded-sm border border-border-warm bg-soft-white p-3 shadow-sm">
-                <div className="relative aspect-[16/10] w-full overflow-hidden rounded-sm">
-                  <Image
-                    src={IMAGES.founder.teachingClassroom.src}
-                    alt={IMAGES.founder.teachingClassroom.alt}
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
                     className="object-cover object-top"
