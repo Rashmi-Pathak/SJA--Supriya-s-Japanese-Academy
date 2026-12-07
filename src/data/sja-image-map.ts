@@ -283,13 +283,6 @@ export const SJA_IMAGES = {
       category: "student-achievements",
     },
     {
-      src: "/images/sja/student-achievements/25_two_students_with_certificates.jpg",
-      alt: "Two students holding Japanese language certificates",
-      width: 1257,
-      height: 801,
-      category: "student-achievements",
-    },
-    {
       src: "/images/sja/events-and-recognition/19_students_stage_recognition_event.jpg",
       alt: "Students recognized on stage at an academy event",
       width: 1600,

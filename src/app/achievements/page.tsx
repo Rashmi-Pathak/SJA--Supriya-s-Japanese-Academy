@@ -94,7 +94,7 @@ export default function AchievementsPage() {
           <div className="relative h-[340px] w-full sm:h-[430px] lg:h-[470px]">
             <CircularGallery
               items={GALLERY_ITEMS}
-              radius={560}
+              radius={680}
               autoRotateSpeed={0.035}
               onSelectItem={(item) => {
                 const found = ACHIEVEMENT_ENTRIES.find(

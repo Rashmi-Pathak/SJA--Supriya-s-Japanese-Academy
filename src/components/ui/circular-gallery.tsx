@@ -57,7 +57,7 @@ const CircularGallery = React.forwardRef<HTMLDivElement, CircularGalleryProps>(
         if (mobile) {
           setResponsiveRadius(Math.min(radius, 420));
         } else if (window.innerWidth < 1024) {
-          setResponsiveRadius(Math.min(radius, 430));
+          setResponsiveRadius(Math.min(radius, 520));
         } else {
           setResponsiveRadius(radius);
         }
@@ -239,7 +239,7 @@ const CircularGallery = React.forwardRef<HTMLDivElement, CircularGalleryProps>(
                   type="button"
                   aria-label={item.common}
                   onClick={() => onSelectItem?.(item)}
-                  className="absolute left-1/2 top-1/2 -ml-[135px] -mt-[180px] h-[360px] w-[270px] cursor-pointer text-left lg:-ml-[150px] lg:-mt-[200px] lg:h-[400px] lg:w-[300px] focus:outline-none"
+                  className="absolute left-1/2 top-1/2 -ml-[120px] -mt-[170px] h-[340px] w-[240px] cursor-pointer text-left lg:-ml-[132px] lg:-mt-[190px] lg:h-[380px] lg:w-[264px] focus:outline-none"
                   style={{
                     transform: `rotateY(${itemAngle}deg) translateZ(${responsiveRadius}px)`,
                     opacity,
@@ -251,7 +251,7 @@ const CircularGallery = React.forwardRef<HTMLDivElement, CircularGalleryProps>(
                       src={item.photo.url}
                       alt={item.photo.text}
                       fill
-                      sizes="(max-width: 1024px) 270px, 300px"
+                      sizes="(max-width: 1024px) 240px, 264px"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                       style={{ objectPosition: item.photo.pos || "center top" }}
                     />
