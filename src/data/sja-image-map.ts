@@ -75,12 +75,12 @@ export const SJA_IMAGES = {
     ] satisfies SjaImageAsset[],
     eventsPreview: [
       {
-        src: "/images/sja/cultural-events/14_students_japanese_calligraphy_activity.jpg",
-        alt: "Students participating in a Japanese calligraphy activity",
-        width: 2048,
-        height: 2048,
+        src: "/images/sja/cultural-events/cultural-exchange-saree.jpg",
+        alt: "Japanese cultural exchange participants wearing traditional Indian sarees at SJA",
+        width: 1024,
+        height: 1024,
         category: "cultural-events",
-        caption: "Japanese calligraphy activity",
+        caption: "Cross-cultural exchange celebration",
       },
       {
         src: "/images/sja/cultural-events/16_cultural_workshop_group_activity.jpg",

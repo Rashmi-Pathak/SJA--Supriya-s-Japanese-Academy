@@ -21,7 +21,7 @@ export default function PrivacyPolicyPage() {
         <section className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8 space-y-6 text-sm sm:text-base leading-relaxed text-ink/80">
           <p>
             {SITE_CONFIG.name} respects your privacy. Information submitted
-            through our trial class or admissions enquiry forms—such as your
+            through our admissions or contact enquiry forms—such as your
             name, email address, phone number, and preferred course—is used
             solely to respond to your enquiry and share relevant batch
             information.

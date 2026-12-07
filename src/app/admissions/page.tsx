@@ -8,9 +8,9 @@ import { COURSES } from "@/data/courses";
 import { getWhatsAppUrl, SITE_CONFIG } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Admissions & Trial Classes",
+  title: "Admissions & Enquiries",
   description:
-    "Enquire about upcoming JLPT N5–N1 batches, online and offline class options, and trial sessions at Supriya's Japanese Academy.",
+    "Enquire about upcoming JLPT N5–N1 batches and online and offline class options at Supriya's Japanese Academy.",
   alternates: { canonical: "/admissions" },
 };
 
@@ -20,11 +20,11 @@ export default function AdmissionsPage() {
   return (
     <>
       <PageHeader
-        label="Admissions & Trial Classes"
-        japaneseLabel="入学案内・体験レッスン"
-        japaneseMeaning="Admissions & trial lessons"
+        label="Admissions & Enquiries"
+        japaneseLabel="入学案内"
+        japaneseMeaning="Admissions guide"
         title="Begin Your Japanese Journey."
-        description="Explore our available levels, online and offline learning modes, and submit your enquiry for upcoming batches or a trial session."
+        description="Explore our available levels, online and offline learning modes, and submit your enquiry for upcoming batches."
       />
 
       <PaperTexture variant="ivory">

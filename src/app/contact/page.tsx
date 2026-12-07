@@ -8,7 +8,7 @@ import { getWhatsAppUrl, SITE_CONFIG } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Supriya's Japanese Academy for JLPT N5–N1 courses and trial sessions via phone, email, or WhatsApp.",
+    "Contact Supriya's Japanese Academy for JLPT N5–N1 courses and batch enquiries via phone, email, or WhatsApp.",
   alternates: { canonical: "/contact" },
 };
 
@@ -20,7 +20,7 @@ export default function ContactPage() {
         japaneseLabel="お問い合わせ"
         japaneseMeaning="Contact / Enquiries"
         title="We Would Love to Hear From You."
-        description="Reach out for batch schedules, trial class enquiries, or offline classroom location details."
+        description="Reach out for batch schedules, course enquiries, or offline classroom location details."
       />
 
       <PaperTexture variant="ivory">

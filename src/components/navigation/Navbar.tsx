@@ -307,7 +307,7 @@ export function Navbar() {
                   onClick={closeMenus}
                   className="flex w-full items-center justify-center gap-2 rounded-sm bg-crimson px-5 py-3 text-sm font-medium text-soft-white"
                 >
-                  Enquire Now / Book a Trial Class
+                  Enquire Now
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

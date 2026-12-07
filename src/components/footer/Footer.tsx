@@ -75,7 +75,7 @@ export function Footer() {
               ))}
               <li>
                 <Link href="/admissions" className="text-sakura hover:underline">
-                  Admissions & Trial Classes
+                  Admissions & Enquiries
                 </Link>
               </li>
             </ul>

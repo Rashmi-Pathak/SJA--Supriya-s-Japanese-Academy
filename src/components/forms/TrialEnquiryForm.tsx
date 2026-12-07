@@ -122,14 +122,14 @@ export function TrialEnquiryForm({
     >
       <div className="mb-6">
         <p className="font-label text-[10px] font-semibold uppercase tracking-[0.16em] text-crimson">
-          Trial Class & Admissions Enquiry
+          Course & Admissions Enquiry
         </p>
         <h3 className="mt-1.5 font-serif text-2xl sm:text-3xl font-medium text-ink">
           Begin Your Japanese Journey
         </h3>
         <p className="mt-1.5 text-sm text-ink/70">
           Share your preferred level and learning mode. Our team will respond
-          with upcoming batch details and trial session availability.
+          with upcoming batch details and schedule availability.
         </p>
       </div>
 

@@ -129,7 +129,7 @@ export const COURSES: CourseItem[] = [
       {
         question: "Can I join N4 directly if I self-studied N5?",
         answer:
-          "Yes, we can assess your current level during a brief interaction or trial session to recommend the right starting point.",
+          "Yes, we can assess your current level during a brief interaction to recommend the right starting point.",
       },
       {
         question: "Does N4 include speaking practice?",

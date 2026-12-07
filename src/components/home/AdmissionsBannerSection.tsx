@@ -3,6 +3,7 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { SectionLabel } from "@/components/editorial/EditorialPrimitives";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
+import { TrialEnquiryForm } from "@/components/forms/TrialEnquiryForm";
 import { getWhatsAppUrl, SITE_CONFIG } from "@/data/site";
 
 export function AdmissionsBannerSection() {
@@ -10,7 +11,7 @@ export function AdmissionsBannerSection() {
 
   return (
     <PaperTexture variant="ivory" className="border-b border-border-warm">
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20 space-y-12">
         <ScrollReveal className="rounded-sm border border-border-warm bg-soft-white p-6 sm:p-10 lg:p-12 shadow-sm">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7 space-y-4">
@@ -20,22 +21,16 @@ export function AdmissionsBannerSection() {
               </h2>
               <p className="max-w-xl text-base leading-relaxed text-ink/75">
                 Take your first step towards learning Japanese. Explore our
-                courses and enquire about upcoming batches and trial sessions.
+                courses and enquire about upcoming batches.
               </p>
 
-              <div className="flex flex-wrap items-center gap-3.5 pt-2">
+              <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
                   href="/admissions"
                   className="inline-flex items-center gap-2 rounded-sm bg-crimson px-6 py-3 text-sm font-medium text-soft-white transition-all hover:bg-crimson/90"
                 >
                   Enquire Now
                   <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center gap-2 rounded-sm border border-ink/25 bg-washi px-5 py-3 text-sm font-medium text-ink transition-colors hover:border-crimson hover:text-crimson"
-                >
-                  Book a Trial Class
                 </Link>
                 <a
                   href={getWhatsAppUrl()}
@@ -71,6 +66,11 @@ export function AdmissionsBannerSection() {
               </dl>
             </div>
           </div>
+        </ScrollReveal>
+
+        {/* Course & Admissions Enquiry Form */}
+        <ScrollReveal delay={0.1} className="mx-auto max-w-4xl">
+          <TrialEnquiryForm />
         </ScrollReveal>
       </section>
     </PaperTexture>
