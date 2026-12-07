@@ -1,7 +1,7 @@
 import { IMAGES } from "./images";
 
 export interface CourseItem {
-  slug: "n5" | "n4" | "n3" | "n2" | "n1" | "customized";
+  slug: "n5" | "n4" | "n3" | "n2" | "n1";
   level: string;
   japaneseLabel: string;
   japaneseMeaning: string;
@@ -273,51 +273,6 @@ export const COURSES: CourseItem[] = [
         question: "Who is JLPT N1 best suited for?",
         answer:
           "N1 is ideal for N2 graduates aiming for top-tier bilingual careers, university research, or complete mastery of Japanese.",
-      },
-    ],
-  },
-  {
-    slug: "customized",
-    level: "Custom",
-    japaneseLabel: "個別 · 目的別",
-    japaneseMeaning: "Individual · Goal-oriented",
-    title: "Customized Japanese Courses",
-    stageLabel: "Tailored Path",
-    shortDescription:
-      "Personalized Japanese learning tailored to your pace, goals, travel plans, or corporate requirements.",
-    fullDescription:
-      "Every learner has a unique goal. SJA's customized courses adapt curriculum, pace, and focus areas—whether you need conversational travel Japanese, interview preparation, school support, or one-on-one mentoring.",
-    image: IMAGES.courses.customized.src,
-    imageAlt: IMAGES.courses.customized.alt,
-    whoShouldJoin: [
-      "Learners needing flexible schedules or one-on-one attention",
-      "Professionals preparing for Japan relocation or client meetings",
-      "School students seeking focused academic support",
-      "Travelers wanting practical conversational readiness",
-    ],
-    learningOutcomes: [
-      "Learn at a pace tailored to your availability and goals",
-      "Focus on speaking, business etiquette, or exam prep as needed",
-      "Receive direct, continuous feedback from Supriya Gaikar",
-    ],
-    skillsCovered: [
-      { title: "Custom Syllabus", detail: "Built around your specific objectives" },
-      { title: "Flexible Pacing", detail: "1-on-1 or small custom group sessions" },
-      { title: "Practical Focus", detail: "Conversation, etiquette, or targeted JLPT" },
-      { title: "Direct Mentorship", detail: "Personalized guidance and progress tracking" },
-    ],
-    curriculumOutline: [
-      { module: "Step 01 · Goal Assessment", topics: "Understanding your current level, timeline, and objectives" },
-      { module: "Step 02 · Tailored Study Plan", topics: "Custom mix of speaking, script, grammar, and culture" },
-      { module: "Step 03 · Guided Sessions", topics: "Interactive online or offline lessons with practice tasks" },
-    ],
-    format: "Online & Offline · Flexible personalized scheduling",
-    durationPlaceholder: "Designed around your timeline upon consultation",
-    faqs: [
-      {
-        question: "How do I start a customized course?",
-        answer:
-          "Book a consultation or trial class via our enquiry form or WhatsApp, and we will design a learning plan around your goals.",
       },
     ],
   },

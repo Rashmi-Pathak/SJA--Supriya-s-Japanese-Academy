@@ -21,7 +21,6 @@ const enquirySchema = z.object({
     "JLPT N3",
     "JLPT N2",
     "JLPT N1",
-    "Customized Course",
     "Not Sure Yet",
   ]),
   preferredMode: z.enum(["Online", "Offline", "Either"]),
@@ -199,7 +198,6 @@ export function TrialEnquiryForm({
             <option value="JLPT N3">JLPT N3 (Intermediate)</option>
             <option value="JLPT N2">JLPT N2 (Upper-Intermediate)</option>
             <option value="JLPT N1">JLPT N1 (Advanced Mastery)</option>
-            <option value="Customized Course">Customized Course</option>
             <option value="Not Sure Yet">Not Sure Yet</option>
           </select>
         </div>

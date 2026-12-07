@@ -51,9 +51,7 @@ export default async function CourseDetailPage({
       ? "JLPT N3"
       : course.slug === "n2"
       ? "JLPT N2"
-      : course.slug === "n1"
-      ? "JLPT N1"
-      : "Customized Course";
+      : "JLPT N1";
 
   return (
     <>

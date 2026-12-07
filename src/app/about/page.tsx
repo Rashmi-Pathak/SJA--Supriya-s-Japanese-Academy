@@ -12,7 +12,7 @@ import { SITE_CONFIG } from "@/data/site";
 export const metadata: Metadata = {
   title: "About the Academy",
   description:
-    "Established in 2014, Supriya's Japanese Academy offers structured JLPT N5–N1 and customized Japanese language education online and offline.",
+    "Established in 2014, Supriya's Japanese Academy offers structured JLPT N5–N1 Japanese language education online and offline.",
   alternates: { canonical: "/about" },
 };
 
@@ -120,7 +120,7 @@ export default function AboutPage() {
                     Today · Online & Offline
                   </p>
                   <h3 className="mt-1 font-serif text-2xl font-medium text-ink">
-                    JLPT N5–N1 & Customized Learning
+                    JLPT N5–N1 Learning
                   </h3>
                   <p className="mt-2 text-sm sm:text-base leading-relaxed text-ink/75">
                     Continuing to mentor learners across beginner to advanced

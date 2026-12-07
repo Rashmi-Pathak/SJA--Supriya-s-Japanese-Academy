@@ -11,7 +11,7 @@ import { PaperTexture } from "@/components/editorial/PaperTexture";
 import { COURSES } from "@/data/courses";
 
 export function CourseLevelsSection() {
-  const jlptCourses = COURSES.filter((c) => c.slug !== "customized");
+  const jlptCourses = COURSES;
 
   return (
     <PaperTexture variant="paper" className="border-b border-border-warm">
@@ -31,7 +31,7 @@ export function CourseLevelsSection() {
             href="/courses"
             className="inline-flex items-center gap-2 text-sm font-medium text-crimson hover:underline underline-offset-4"
           >
-            Compare All Courses & Customized Paths
+            Compare All Courses
             <ArrowRight className="h-4 w-4" />
           </Link>
         </ScrollReveal>

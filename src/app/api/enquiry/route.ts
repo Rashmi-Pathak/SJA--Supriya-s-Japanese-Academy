@@ -11,7 +11,6 @@ const enquiryPayloadSchema = z.object({
     "JLPT N3",
     "JLPT N2",
     "JLPT N1",
-    "Customized Course",
     "Not Sure Yet",
   ]),
   preferredMode: z.enum(["Online", "Offline", "Either"]),

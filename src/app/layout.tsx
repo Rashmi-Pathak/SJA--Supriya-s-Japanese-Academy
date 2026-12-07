@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     template: "%s | Supriya's Japanese Academy",
   },
   description:
-    "Established in 2014, Supriya's Japanese Academy offers structured JLPT N5–N1 preparation, customized Japanese courses, and practical communication online and offline.",
+    "Established in 2014, Supriya's Japanese Academy offers structured JLPT N5–N1 preparation and practical communication online and offline.",
   openGraph: {
     type: "website",
     locale: "en_IN",

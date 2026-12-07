@@ -162,9 +162,7 @@ export function Navbar() {
                             >
                               <div className="flex items-center justify-between gap-2">
                                 <span className="font-serif text-base font-semibold text-ink group-hover:text-crimson">
-                                  {course.level === "Custom"
-                                    ? "Customized"
-                                    : `JLPT ${course.level}`}
+                                  JLPT {course.level}
                                 </span>
                                 <span className="rounded-sm bg-sakura/45 px-2 py-0.5 font-label text-[10px] font-semibold uppercase tracking-wider text-ink/80">
                                   {course.stageLabel}

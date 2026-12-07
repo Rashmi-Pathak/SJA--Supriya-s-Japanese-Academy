@@ -162,17 +162,17 @@ export function WhyChooseSection() {
                 Personalized Attention
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-ink/75">
-                Supportive batch sizes and customized courses tailored to your
-                learning pace.
+                Supportive batch sizes and attentive mentorship tailored to help
+                every learner progress with confidence.
               </p>
             </div>
             <div className="mt-4">
               <EditorialDivider className="mb-3" />
               <Link
-                href="/courses/customized"
+                href="/courses"
                 className="inline-flex items-center gap-1.5 text-xs font-medium text-crimson hover:underline"
               >
-                Explore Customized Courses
+                Explore JLPT Courses
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>

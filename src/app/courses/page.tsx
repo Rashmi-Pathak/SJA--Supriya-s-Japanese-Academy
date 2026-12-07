@@ -8,9 +8,9 @@ import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { COURSES } from "@/data/courses";
 
 export const metadata: Metadata = {
-  title: "Japanese Courses (JLPT N5–N1 & Customized)",
+  title: "Japanese Courses (JLPT N5–N1)",
   description:
-    "Explore JLPT N5, N4, N3, N2, N1, and Customized Japanese language courses at Supriya's Japanese Academy, available online and offline.",
+    "Explore JLPT N5, N4, N3, N2, and N1 Japanese language courses at Supriya's Japanese Academy, available online and offline.",
   alternates: { canonical: "/courses" },
 };
 
@@ -22,7 +22,7 @@ export default function CoursesOverviewPage() {
         japaneseLabel="コース案内"
         japaneseMeaning="Course guide"
         title="Find Your Japanese Learning Path."
-        description="Structured progression from your very first Hiragana characters to advanced JLPT N1 mastery, plus tailored customized courses."
+        description="Structured progression from your very first Hiragana characters to advanced JLPT N1 mastery."
       />
 
       <PaperTexture variant="ivory">

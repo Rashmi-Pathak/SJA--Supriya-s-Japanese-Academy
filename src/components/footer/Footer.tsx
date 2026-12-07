@@ -29,9 +29,8 @@ export function Footer() {
               </div>
             </Link>
             <p className="max-w-sm text-sm leading-relaxed text-washi/75">
-              Structured Japanese language education from JLPT N5 to N1 and
-              customized learning paths—available online and offline with
-              personalized mentorship.
+              Structured Japanese language education from JLPT N5 to N1—available
+              online and offline with personalized mentorship.
             </p>
             <blockquote className="border-l-2 border-crimson pl-3.5 font-serif text-lg italic text-sakura">
               &ldquo;{SITE_CONFIG.quote}&rdquo;
