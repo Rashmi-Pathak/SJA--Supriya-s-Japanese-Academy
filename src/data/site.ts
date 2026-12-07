@@ -1,3 +1,5 @@
+import { WHATSAPP_NUMBER } from "@/config/contact";
+
 export const SITE_CONFIG = {
   name: "Supriya's Japanese Academy",
   shortName: "SJA",
@@ -36,7 +38,7 @@ export const SITE_CONFIG = {
   contact: {
     phone: "+91-9702954888",
     secondaryPhone: "+91-9594840462",
-    whatsappNumber: "919702954888",
+    whatsappNumber: WHATSAPP_NUMBER,
     whatsappPrefill:
       "Hello, I would like to enquire about Japanese language courses at Supriya's Japanese Academy.",
     email: "supriyasjapacademy@gmail.com",

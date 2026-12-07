@@ -44,14 +44,14 @@ export default async function CourseDetailPage({
 
   const defaultEnquiryCourse =
     course.slug === "n5"
-      ? "JLPT N5"
+      ? "JLPT N5 – Complete Beginner"
       : course.slug === "n4"
-      ? "JLPT N4"
+      ? "JLPT N4 – Elementary Japanese"
       : course.slug === "n3"
-      ? "JLPT N3"
+      ? "JLPT N3 – Intermediate Japanese"
       : course.slug === "n2"
-      ? "JLPT N2"
-      : "JLPT N1";
+      ? "JLPT N2 – Upper-Intermediate"
+      : "JLPT N1 – Advanced Mastery";
 
   return (
     <>
