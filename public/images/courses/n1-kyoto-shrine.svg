@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F4EC" />
+      <stop offset="100%" stop-color="#E8DED0" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg1)" />
+  <circle cx="300" cy="145" r="78" fill="#B79A68" fill-opacity="0.16" />
+  <!-- Mountain silhouette -->
+  <path d="M0 295 Q160 205 300 265 T600 245 L600 420 L0 420 Z" fill="#89927A" fill-opacity="0.22" />
+  <!-- Grand Shrine Roof & Golden Crest -->
+  <g transform="translate(155, 115)">
+    <path d="M10 90 Q145 35 280 90 L300 106 L-10 106 Z" fill="#282523" fill-opacity="0.86" />
+    <path d="M40 68 Q145 25 250 68" stroke="#B79A68" stroke-width="4" stroke-linecap="round" />
+    <rect x="45" y="106" width="200" height="92" fill="#FFFDF9" stroke="#282523" stroke-opacity="0.35" stroke-width="2" />
+    <rect x="115" y="128" width="60" height="70" fill="#A92735" fill-opacity="0.85" />
+    <rect x="25" y="198" width="240" height="14" fill="#B79A68" fill-opacity="0.65" />
+  </g>
+  <!-- Subtle sakura -->
+  <g fill="#EBC7C7" fill-opacity="0.85">
+    <circle cx="95" cy="105" r="11" />
+    <circle cx="112" cy="96" r="8" fill="#F6E6E5" />
+    <circle cx="495" cy="115" r="12" />
+    <circle cx="515" cy="106" r="9" fill="#C98F98" fill-opacity="0.55" />
+  </g>
+</svg>
