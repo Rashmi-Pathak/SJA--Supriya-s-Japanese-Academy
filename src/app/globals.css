@@ -1,26 +1,162 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Primary Palette */
+  --washi-ivory: #F8F4EC;
+  --warm-paper: #F2EADF;
+  --soft-sakura: #EBC7C7;
+  --dusty-rose: #C98F98;
+  --japanese-red: #A92735;
+  --ink-black: #282523;
+  --warm-beige: #E8DED0;
+  --muted-moss: #89927A;
+  --muted-gold: #B79A68;
+
+  /* Secondary Palette */
+  --soft-white: #FFFDF9;
+  --light-blush: #F6E6E5;
+  --deep-charcoal: #242321;
+  --soft-border: #E5DDD3;
+
+  --background: var(--washi-ivory);
+  --foreground: var(--ink-black);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-washi: var(--washi-ivory);
+  --color-paper: var(--warm-paper);
+  --color-sakura: var(--soft-sakura);
+  --color-rose: var(--dusty-rose);
+  --color-crimson: var(--japanese-red);
+  --color-ink: var(--ink-black);
+  --color-beige: var(--warm-beige);
+  --color-moss: var(--muted-moss);
+  --color-gold: var(--muted-gold);
+  --color-soft-white: var(--soft-white);
+  --color-blush: var(--light-blush);
+  --color-charcoal: var(--deep-charcoal);
+  --color-border-warm: var(--soft-border);
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --font-jp: var(--font-noto-serif-jp), serif;
+  --font-label: var(--font-manrope), system-ui, sans-serif;
+  --font-hand: var(--font-caveat), cursive;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: var(--washi-ivory);
+  color: var(--ink-black);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--washi-ivory);
+  color: var(--ink-black);
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Lightweight GPU-friendly Washi Paper Texture (zero SVG filter lag) */
+.washi-grain {
+  position: relative;
+}
+
+.washi-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image:
+    radial-gradient(rgba(40, 37, 35, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(201, 143, 152, 0.035) 1px, transparent 0);
+  background-size: 24px 24px, 36px 36px;
+  background-position: 0 0, 12px 14px;
+  z-index: 0;
+}
+
+.washi-fibers {
+  position: relative;
+}
+
+.washi-fibers::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.22;
+  background-image:
+    radial-gradient(circle at 18% 25%, rgba(183, 154, 104, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 82% 75%, rgba(201, 143, 152, 0.1) 0%, transparent 50%);
+  z-index: 0;
+}
+
+/* Ink wash subtle gradient */
+.ink-wash-bg {
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 20%, rgba(232, 222, 208, 0.55) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 50% at 85% 80%, rgba(235, 199, 199, 0.28) 0%, transparent 65%),
+    var(--washi-ivory);
+}
+
+/* Vertical Japanese Typography */
+.writing-vertical-jp {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+/* Subtle Marquee Keyframes */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--warm-paper);
+}
+::-webkit-scrollbar-thumb {
+  background: #cfc4b6;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--dusty-rose);
 }
