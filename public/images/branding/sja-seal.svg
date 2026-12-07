@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="56" fill="#A92735" />
+  <circle cx="60" cy="60" r="50" stroke="#F8F4EC" stroke-width="1.5" stroke-opacity="0.45" />
+  <!-- Minimalist Torii Gate inside seal -->
+  <path d="M26 38C44 33 76 33 94 38" stroke="#FFFDF9" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M32 48H88" stroke="#FFFDF9" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M44 40V84" stroke="#FFFDF9" stroke-width="4" stroke-linecap="round" />
+  <path d="M76 40V84" stroke="#FFFDF9" stroke-width="4" stroke-linecap="round" />
+  <path d="M60 36V48" stroke="#FFFDF9" stroke-width="3" stroke-linecap="round" />
+  <text x="60" y="75" text-anchor="middle" fill="#FFFDF9" font-family="serif" font-size="14" letter-spacing="2" opacity="0.9">和</text>
+</svg>
