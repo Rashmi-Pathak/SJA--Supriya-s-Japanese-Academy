@@ -58,7 +58,7 @@ export default function AchievementsPage() {
   const [selected, setSelected] = useState<AchievementEntry | null>(null);
 
   return (
-    <div className="relative overflow-x-clip bg-gradient-to-br from-washi via-blush/85 to-sakura/60 washi-grain">
+    <div className="relative overflow-x-clip bg-gradient-to-br from-washi via-blush/85 to-sakura/60 pb-20 sm:pb-28 washi-grain">
       <SakuraDecoration position="top-right" className="opacity-65" />
 
       {/* Header */}
