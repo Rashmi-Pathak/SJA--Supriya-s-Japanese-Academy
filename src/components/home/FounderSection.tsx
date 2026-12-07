@@ -57,8 +57,25 @@ export function FounderSection() {
             <EditorialDivider accent className="max-w-sm" />
 
             <div className="space-y-4 text-base sm:text-lg leading-relaxed text-ink/80">
-              <p>{SITE_CONFIG.founder.intro}</p>
-              <p>{SITE_CONFIG.founder.philosophy}</p>
+              <p className="font-serif text-xl font-medium text-ink">
+                {SITE_CONFIG.founder.greeting}
+              </p>
+              <p>
+                An alumna of Birla College of Arts (2nd Rank in HSC) and Ruia
+                College, Mumbai (B.M.M. Advertising),{" "}
+                {SITE_CONFIG.founder.fullName} began her career as a Japanese
+                Guest Relations Executive with Holiday Inn and Grand Hyatt
+                before founding SJA in 2014.
+              </p>
+              <p>
+                With over a decade of teaching experience—including teaching at
+                B.K. Birla College, Kalyan since 2017—she holds an M.A. in
+                Japanese Language from Tilak Maharashtra Vidyapeeth, Pune (2024),
+                a Teacher Training Certification jointly recognized by the
+                Ministry of Japan and the Ministry of India, and works as a
+                Freelance Translator for &ldquo;Ninja Hattori&rdquo; on
+                Nickelodeon.
+              </p>
               <p className="font-serif text-xl italic text-ink/90">
                 &ldquo;{SITE_CONFIG.founder.personalMessage}&rdquo;
               </p>

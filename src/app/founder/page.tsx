@@ -50,23 +50,25 @@ export default function FounderPage() {
             <div className="lg:col-span-7 space-y-8">
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <SectionLabel>Founding Story · 2014</SectionLabel>
+                  <SectionLabel>Know Your Trainer · Est. 2014</SectionLabel>
                   <JapaneseStamp text="SJA" size="sm" />
                 </div>
                 <h2 className="font-serif text-3xl sm:text-4xl font-medium text-ink">
-                  Building Confidence, One Word at a Time
+                  {SITE_CONFIG.founder.greeting}
                 </h2>
-                <p className="text-base sm:text-lg leading-relaxed text-ink/80">
-                  {SITE_CONFIG.founder.intro}
-                </p>
-                <p className="text-base sm:text-lg leading-relaxed text-ink/80">
-                  {SITE_CONFIG.founder.philosophy}
+                <div className="space-y-4 text-base sm:text-lg leading-relaxed text-ink/80">
+                  {SITE_CONFIG.founder.bioParagraphs.map((paragraph, idx) => (
+                    <p key={idx}>{paragraph}</p>
+                  ))}
+                </div>
+                <p className="pt-2 font-serif text-lg font-medium text-crimson">
+                  Thank you. — {SITE_CONFIG.founder.fullName}
                 </p>
               </div>
 
               <div className="rounded-sm border border-border-warm bg-paper/75 p-6 space-y-3">
                 <h3 className="font-serif text-2xl font-medium text-ink">
-                  Academy Highlights
+                  Credentials & Highlights
                 </h3>
                 <ul className="space-y-2.5 text-sm sm:text-base text-ink/80">
                   {SITE_CONFIG.founder.confirmedHighlights.map((item) => (
@@ -83,7 +85,7 @@ export default function FounderPage() {
                   &ldquo;{SITE_CONFIG.founder.personalMessage}&rdquo;
                 </p>
                 <footer className="font-hand text-2xl text-crimson">
-                  — {SITE_CONFIG.founder.name}
+                  — {SITE_CONFIG.founder.fullName}
                 </footer>
               </blockquote>
 
