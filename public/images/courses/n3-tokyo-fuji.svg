@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8F4EC" />
+      <stop offset="55%" stop-color="#F6E6E5" />
+      <stop offset="100%" stop-color="#E8DED0" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg3)" />
+  <circle cx="170" cy="135" r="56" fill="#A92735" fill-opacity="0.16" />
+  <!-- Mount Fuji -->
+  <path d="M40 310 L205 145 C228 125 262 125 285 145 L450 310 Z" fill="#C98F98" fill-opacity="0.34" />
+  <path d="M205 145 C228 125 262 125 285 145 L312 172 C292 166 276 178 260 170 C244 162 228 176 212 168 C198 162 184 170 174 166 Z" fill="#FFFDF9" fill-opacity="0.85" />
+  <!-- Tokyo Skyline & Tower -->
+  <g fill="#282523" fill-opacity="0.65">
+    <rect x="65" y="265" width="32" height="65" />
+    <rect x="108" y="245" width="40" height="85" />
+    <rect x="160" y="275" width="28" height="55" />
+    <rect x="330" y="255" width="38" height="75" />
+    <rect x="380" y="235" width="46" height="95" />
+    <rect x="495" y="260" width="42" height="70" />
+  </g>
+  <!-- Tokyo Tower silhouette -->
+  <g stroke="#A92735" stroke-width="2.5" stroke-opacity="0.82">
+    <line x1="458" y1="120" x2="458" y2="165" />
+    <path d="M446 215 L458 165 L470 215 Z" fill="#A92735" fill-opacity="0.2" />
+    <path d="M432 325 L448 215 L468 215 L484 325" fill="none" />
+    <line x1="442" y1="265" x2="474" y2="265" />
+  </g>
+  <rect x="0" y="325" width="600" height="95" fill="#E8DED0" fill-opacity="0.7" />
+</svg>
