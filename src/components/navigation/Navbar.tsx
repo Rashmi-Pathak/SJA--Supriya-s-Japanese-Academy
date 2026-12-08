@@ -71,7 +71,7 @@ export function Navbar() {
           <img
             src={IMAGES.branding.logoMark}
             alt="Supriya's Japanese Academy logo"
-            className="h-10 w-10 sm:h-12 sm:w-12 shrink-0 object-contain transition-transform duration-300 group-hover:scale-105"
+            className="h-12 w-12 sm:h-14 sm:w-14 shrink-0 object-contain transition-transform duration-300 group-hover:scale-105"
           />
           <div className="flex min-w-0 flex-col">
             <span className="truncate font-serif text-base sm:text-xl font-semibold leading-none tracking-tight text-ink">

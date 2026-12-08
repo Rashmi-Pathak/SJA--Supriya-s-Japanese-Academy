@@ -17,7 +17,7 @@ export function Footer() {
               <img
                 src={IMAGES.branding.logoMark}
                 alt="Supriya's Japanese Academy logo"
-                className="h-12 w-12 rounded-sm bg-soft-white p-0.5 object-contain"
+                className="h-14 w-14 rounded-sm bg-soft-white p-1 object-contain"
               />
               <div>
                 <p className="font-serif text-xl font-semibold text-soft-white">
