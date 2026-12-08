@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone, MessageCircle } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { IMAGES } from "@/data/images";
-import { getWhatsAppUrl, SITE_CONFIG } from "@/data/site";
+import { SITE_CONFIG } from "@/data/site";
 import { COURSES } from "@/data/courses";
 
 export function Footer() {
@@ -111,55 +111,36 @@ export function Footer() {
               </li>
             </ul>
 
-            <div className="pt-2">
-              <p className="font-label text-[10px] uppercase tracking-[0.14em] text-washi/60 mb-2.5">
+            <div className="pt-3">
+              <p className="font-label text-[10px] uppercase tracking-[0.14em] text-sakura/90 mb-3">
                 Connect With Us
               </p>
-              <div className="flex items-center gap-2.5">
+              <div className="flex flex-wrap items-center gap-3">
                 <a
                   href={SITE_CONFIG.social.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
-                  className="rounded-full border border-washi/20 p-2 text-washi/80 transition-colors hover:border-sakura hover:text-sakura"
+                  className="inline-flex items-center gap-2 rounded-sm border border-sakura/45 bg-washi/10 px-4 py-2.5 text-sm font-medium text-soft-white transition-all hover:border-crimson hover:bg-crimson"
                 >
-                  <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <svg className="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
                     <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                     <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
                   </svg>
-                </a>
-                <a
-                  href={SITE_CONFIG.social.youtube}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="YouTube"
-                  className="rounded-full border border-washi/20 p-2 text-washi/80 transition-colors hover:border-sakura hover:text-sakura"
-                >
-                  <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
-                    <path d="m10 15 5-3-5-3v6z" />
-                  </svg>
+                  <span>Instagram</span>
                 </a>
                 <a
                   href={SITE_CONFIG.social.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
-                  className="rounded-full border border-washi/20 p-2 text-washi/80 transition-colors hover:border-sakura hover:text-sakura"
+                  className="inline-flex items-center gap-2 rounded-sm border border-sakura/45 bg-washi/10 px-4 py-2.5 text-sm font-medium text-soft-white transition-all hover:border-crimson hover:bg-crimson"
                 >
-                  <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <svg className="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
                   </svg>
-                </a>
-                <a
-                  href={getWhatsAppUrl()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="WhatsApp Enquiry"
-                  className="rounded-full border border-washi/20 p-2 text-washi/80 transition-colors hover:border-sakura hover:text-sakura"
-                >
-                  <MessageCircle className="h-4 w-4" />
+                  <span>Facebook</span>
                 </a>
               </div>
             </div>
