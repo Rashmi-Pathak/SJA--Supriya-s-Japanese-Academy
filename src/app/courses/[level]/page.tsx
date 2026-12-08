@@ -51,7 +51,9 @@ export default async function CourseDetailPage({
       ? "JLPT N3 – Intermediate Japanese"
       : course.slug === "n2"
       ? "JLPT N2 – Upper-Intermediate"
-      : "JLPT N1 – Advanced Mastery";
+      : course.slug === "n1"
+      ? "JLPT N1 – Advanced Mastery"
+      : "Customized Japanese Courses";
 
   return (
     <>

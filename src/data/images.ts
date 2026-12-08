@@ -7,7 +7,7 @@ export interface ImageAsset {
 
 export const IMAGES = {
   branding: {
-    logoMark: "/images/branding/sja-seal.svg",
+    logoMark: "/images/branding/sja-logo.png",
   },
   japan: {
     heroLandscape: {
@@ -43,6 +43,10 @@ export const IMAGES = {
     n1: {
       src: "/images/courses/n1.jpg",
       alt: "JLPT N1 Advanced Mastery course visual with Kinkaku-ji pavilion and Mount Fuji",
+    },
+    customized: {
+      src: "/images/courses/n2.jpg",
+      alt: "Serene Japanese architectural study space for customized learning",
     },
   },
   founder: {

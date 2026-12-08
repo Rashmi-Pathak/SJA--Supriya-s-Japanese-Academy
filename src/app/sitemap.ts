@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/courses",
     "/achievements",
+    "/alumni-reviews",
     "/student-stories",
     "/gallery",
     "/founder",

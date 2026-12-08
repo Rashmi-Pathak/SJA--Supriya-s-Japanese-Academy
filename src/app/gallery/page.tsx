@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, Lock, Maximize2 } from "lucide-react";
+import { ChevronLeft, ChevronRight, Maximize2 } from "lucide-react";
 import { PageHeader } from "@/components/editorial/PageHeader";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
@@ -20,7 +20,7 @@ type GalleryCategory =
 interface GalleryItem {
   id: string;
   title: string;
-  category: Exclude<GalleryCategory, "All" | "Online Learning">;
+  category: Exclude<GalleryCategory, "All">;
   asset: SjaImageAsset;
 }
 
@@ -67,6 +67,12 @@ const RAW_ITEMS: GalleryItem[] = [
     category: "Events & Recognition" as const,
     asset,
   })),
+  ...SJA_IMAGES.onlineClasses.map((asset, i) => ({
+    id: `onl-${i}`,
+    title: asset.alt,
+    category: "Online Learning" as const,
+    asset,
+  })),
 ];
 
 export default function GalleryPage() {
@@ -74,9 +80,7 @@ export default function GalleryPage() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
   const filtered =
-    category === "Online Learning"
-      ? []
-      : category === "All"
+    category === "All"
       ? RAW_ITEMS
       : RAW_ITEMS.filter((i) => i.category === category);
 
@@ -135,44 +139,30 @@ export default function GalleryPage() {
             ))}
           </div>
 
-          {category === "Online Learning" ? (
-            <div className="mx-auto max-w-2xl rounded-sm border border-border-warm bg-soft-white p-8 text-center shadow-sm space-y-3">
-              <Lock className="mx-auto h-6 w-6 text-crimson" />
-              <h2 className="font-serif text-2xl font-medium text-ink">
-                Online Class Screenshots — Pending Privacy Review
-              </h2>
-              <p className="text-sm leading-relaxed text-ink/75">
-                Online meeting collages are currently held in review until
-                participant consent is confirmed and visible display names are
-                blurred or removed.
-              </p>
-            </div>
-          ) : (
-            <div className="columns-1 gap-6 space-y-6 sm:columns-2 lg:columns-3">
-              {filtered.map((item, idx) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => setActiveIndex(idx)}
-                  className="group block w-full break-inside-avoid rounded-sm border border-border-warm bg-soft-white p-3 text-left shadow-sm transition-all hover:border-crimson/40 hover:shadow-md"
-                >
-                  <div className="relative overflow-hidden rounded-sm bg-paper">
-                    <Image
-                      src={item.asset.src}
-                      alt={item.asset.alt}
-                      width={item.asset.width}
-                      height={item.asset.height}
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                    <span className="absolute right-3 top-3 rounded-full bg-soft-white/90 p-2 opacity-0 shadow-sm transition-opacity group-hover:opacity-100">
-                      <Maximize2 className="h-4 w-4 text-crimson" />
-                    </span>
-                  </div>
-                </button>
-              ))}
-            </div>
-          )}
+          <div className="columns-1 gap-6 space-y-6 sm:columns-2 lg:columns-3">
+            {filtered.map((item, idx) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setActiveIndex(idx)}
+                className="group block w-full break-inside-avoid rounded-sm border border-border-warm bg-soft-white p-3 text-left shadow-sm transition-all hover:border-crimson/40 hover:shadow-md"
+              >
+                <div className="relative overflow-hidden rounded-sm bg-paper">
+                  <Image
+                    src={item.asset.src}
+                    alt={item.asset.alt}
+                    width={item.asset.width}
+                    height={item.asset.height}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  />
+                  <span className="absolute right-3 top-3 rounded-full bg-soft-white/90 p-2 opacity-0 shadow-sm transition-opacity group-hover:opacity-100">
+                    <Maximize2 className="h-4 w-4 text-crimson" />
+                  </span>
+                </div>
+              </button>
+            ))}
+          </div>
         </section>
 
         {/* Full-screen Accessible Lightbox with Keyboard Prev/Next */}

@@ -391,4 +391,21 @@ export const SJA_IMAGES = {
       category: "group-photos",
     },
   ] satisfies SjaImageAsset[],
+
+  onlineClasses: [
+    {
+      src: "/images/sja/online-classes/online-class-01.jpg",
+      alt: "Supriya's Japanese Academy live online class session with students",
+      width: 960,
+      height: 540,
+      category: "classroom-and-learning",
+    },
+    {
+      src: "/images/sja/online-classes/online-class-02.jpg",
+      alt: "Interactive online Japanese origami and cultural session",
+      width: 1280,
+      height: 720,
+      category: "classroom-and-learning",
+    },
+  ] satisfies SjaImageAsset[],
 } as const;

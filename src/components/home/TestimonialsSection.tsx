@@ -6,6 +6,7 @@ import useEmblaCarousel from "embla-carousel-react";
 import { ArrowLeft, ArrowRight, Quote } from "lucide-react";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { SectionLabel } from "@/components/editorial/EditorialPrimitives";
+import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
 import { AcademyPhotoPlaceholder } from "@/components/editorial/AcademyPhotoPlaceholder";
 import { TESTIMONIALS } from "@/data/testimonials";
@@ -33,13 +34,21 @@ export function TestimonialsSection() {
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <ScrollReveal className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl space-y-3">
-            <SectionLabel>Student Voices · 受講生の声</SectionLabel>
+            <div className="flex items-center gap-2">
+              <SectionLabel>Alumni Voices</SectionLabel>
+              <span className="text-crimson/50">·</span>
+              <JapaneseText
+                jp="卒業生の声"
+                en="Voices of our graduates"
+                className="text-xs text-crimson"
+              />
+            </div>
             <h2 className="font-serif text-4xl sm:text-5xl font-medium tracking-tight text-ink">
-              Our Students, Our Stories.
+              Alumni & Reviews.
             </h2>
             <p className="text-base sm:text-lg text-ink/75">
-              Real journeys, steady mentorship, and shared milestones across
-              online and offline cohorts.
+              Hear from our alumni and learners across JLPT N5–N1 and customized
+              cohorts.
             </p>
           </div>
           <div className="flex items-center gap-3">
@@ -125,10 +134,10 @@ export function TestimonialsSection() {
           </div>
 
           <Link
-            href="/student-stories"
+            href="/alumni-reviews"
             className="inline-flex items-center gap-2 text-sm font-medium text-crimson hover:underline underline-offset-4"
           >
-            Read All Student Stories
+            View All Alumni & Reviews
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

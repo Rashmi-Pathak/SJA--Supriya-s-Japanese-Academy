@@ -104,6 +104,7 @@ export const NAV_LINKS = [
   { label: "About", href: "/about" },
   { label: "Courses", href: "/courses", hasDropdown: true },
   { label: "Achievements", href: "/achievements" },
+  { label: "Alumni & Reviews", href: "/alumni-reviews" },
   { label: "Events & Workshops", href: "/events" },
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },

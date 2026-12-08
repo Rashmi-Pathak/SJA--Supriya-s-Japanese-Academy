@@ -70,8 +70,8 @@ export function Navbar() {
         >
           <img
             src={IMAGES.branding.logoMark}
-            alt="Supriya's Japanese Academy seal"
-            className="h-9 w-9 sm:h-11 sm:w-11 shrink-0 transition-transform duration-300 group-hover:scale-105"
+            alt="Supriya's Japanese Academy logo"
+            className="h-10 w-10 sm:h-12 sm:w-12 shrink-0 object-contain transition-transform duration-300 group-hover:scale-105"
           />
           <div className="flex min-w-0 flex-col">
             <span className="truncate font-serif text-base sm:text-xl font-semibold leading-none tracking-tight text-ink">
@@ -162,7 +162,9 @@ export function Navbar() {
                             >
                               <div className="flex items-center justify-between gap-2">
                                 <span className="font-serif text-base font-semibold text-ink group-hover:text-crimson">
-                                  JLPT {course.level}
+                                  {course.level === "Custom"
+                                    ? "Customized"
+                                    : `JLPT ${course.level}`}
                                 </span>
                                 <span className="rounded-sm bg-sakura/45 px-2 py-0.5 font-label text-[10px] font-semibold uppercase tracking-wider text-ink/80">
                                   {course.stageLabel}

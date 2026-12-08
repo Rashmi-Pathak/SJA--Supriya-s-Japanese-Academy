@@ -16,8 +16,8 @@ export function Footer() {
             <Link href="/" className="inline-flex items-center gap-3">
               <img
                 src={IMAGES.branding.logoMark}
-                alt="Supriya's Japanese Academy seal"
-                className="h-11 w-11"
+                alt="Supriya's Japanese Academy logo"
+                className="h-12 w-12 rounded-sm bg-soft-white p-0.5 object-contain"
               />
               <div>
                 <p className="font-serif text-xl font-semibold text-soft-white">
@@ -46,6 +46,7 @@ export function Footer() {
               <li><Link href="/about" className="hover:text-sakura transition-colors">About the Academy</Link></li>
               <li><Link href="/founder" className="hover:text-sakura transition-colors">Meet the Founder</Link></li>
               <li><Link href="/achievements" className="hover:text-sakura transition-colors">Achievements</Link></li>
+              <li><Link href="/alumni-reviews" className="hover:text-sakura transition-colors">Alumni & Reviews</Link></li>
               <li><Link href="/events" className="hover:text-sakura transition-colors">Events & Workshops</Link></li>
               <li><Link href="/gallery" className="hover:text-sakura transition-colors">Gallery</Link></li>
               <li><Link href="/journal" className="hover:text-sakura transition-colors">Japanese Journal</Link></li>

@@ -170,7 +170,7 @@ export function HeroSection() {
               {/* Caption Strip below portrait */}
               <div className="mt-3 flex items-center justify-between px-1 text-xs text-ink/70">
                 <span className="font-serif text-base italic text-ink">
-                  &ldquo;Let&apos;s learn Japanese together.&rdquo;
+                  &ldquo;Don&apos;t just learn the language, live the language.&rdquo;
                 </span>
                 <span className="font-hand text-lg text-crimson">— Supriya</span>
               </div>

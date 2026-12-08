@@ -15,6 +15,7 @@ export const COURSE_OPTIONS = [
   "JLPT N3 – Intermediate Japanese",
   "JLPT N2 – Upper-Intermediate",
   "JLPT N1 – Advanced Mastery",
+  "Customized Japanese Courses",
   "Not Sure Yet",
 ] as const;
 
