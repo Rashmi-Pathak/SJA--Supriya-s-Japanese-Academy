@@ -108,7 +108,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-sakura" />
-                <span>{SITE_CONFIG.contact.regionLabel}</span>
+                <span>{SITE_CONFIG.contact.addressNote}</span>
               </li>
             </ul>
 

@@ -70,9 +70,8 @@ export default function ContactPage() {
                   <div className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-crimson" />
                     <div>
-                      <p className="font-medium text-ink">Region</p>
-                      <p>{SITE_CONFIG.contact.regionLabel}</p>
-                      <p className="mt-1 text-xs text-ink/60">
+                      <p className="font-medium text-ink">Class Address</p>
+                      <p className="leading-relaxed">
                         {SITE_CONFIG.contact.addressNote}
                       </p>
                     </div>

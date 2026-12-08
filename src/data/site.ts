@@ -42,9 +42,9 @@ export const SITE_CONFIG = {
     whatsappPrefill:
       "Hello, I would like to enquire about Japanese language courses at Supriya's Japanese Academy.",
     email: "supriyasjapacademy@gmail.com",
-    regionLabel: "Mumbai & Kalyan West (Online & Offline)",
+    regionLabel: "Kalyan West, Maharashtra (Online & Offline)",
     addressNote:
-      "Offline classes in Mumbai / Kalyan West region (exact centre details shared upon enquiry).",
+      "Flower Valley Society, Fairy Tale Building, 2nd Floor, Shop No. 104, Khadakpada, Kalyan West",
     learningModes: ["Online Live Classes", "Offline Classroom Sessions"],
   },
   social: {
