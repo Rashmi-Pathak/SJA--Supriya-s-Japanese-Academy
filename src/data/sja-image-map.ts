@@ -294,6 +294,34 @@ export const SJA_IMAGES = {
   eventsPage: {
     cultural: [
       {
+        src: "/images/sja/events/event-whatsapp-01.jpeg",
+        alt: "SJA students and Japanese visitors posing together in the decorated classroom",
+        width: 1600,
+        height: 1200,
+        category: "cultural-events",
+      },
+      {
+        src: "/images/sja/events/event-whatsapp-02.jpeg",
+        alt: "Japanese guests welcomed with traditional shawls and hospitality at SJA",
+        width: 1600,
+        height: 1200,
+        category: "cultural-events",
+      },
+      {
+        src: "/images/sja/events/event-whatsapp-03.jpeg",
+        alt: "Native Japanese sensei leading an interactive classroom session at SJA",
+        width: 1600,
+        height: 1200,
+        category: "cultural-events",
+      },
+      {
+        src: "/images/sja/events/event-whatsapp-04.jpeg",
+        alt: "Supriya Dhatrak and students welcoming Japanese guests with a floral bouquet",
+        width: 1600,
+        height: 1200,
+        category: "cultural-events",
+      },
+      {
         src: "/images/sja/cultural-events/14_students_japanese_calligraphy_activity.jpg",
         alt: "Students participating in Japanese calligraphy",
         width: 2048,
