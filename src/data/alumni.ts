@@ -1,0 +1,94 @@
+export interface AlumniProfile {
+  id: string;
+  order: number;
+  image: string;
+  name: string | null;
+  namePending: boolean;
+  organization: string;
+  designation: string;
+  location?: string;
+  quote?: string;
+  width: number;
+  height: number;
+  alt: string;
+}
+
+export const ALUMNI_SECTION_COPY = {
+  eyebrow: "Alumni Success Stories",
+  japaneseLabel: "卒業生の活躍",
+  japaneseMeaning: "Graduates making an impact",
+  heading: "Our Alumni, Their Global Stories",
+  supportingLine: "From learning Japanese to building careers across borders.",
+  intro:
+    "Meet members of the SJA learning community and discover the professional paths they have pursued. Their profiles reflect a range of Japan-connected roles, industries and opportunities.",
+  disclaimer:
+    "Profiles reflect individual career paths pursued by SJA learners and alumni.",
+  ctaLabel: "Begin Your Japanese Journey",
+  ctaHref: "/admissions",
+} as const;
+
+export const ALUMNI_PROFILES: AlumniProfile[] = [
+  {
+    id: "alumni-01-namrata-juwatkar",
+    order: 1,
+    image: "/images/sja/alumni/01_namrata_bharat_juwatkar_consular_services.webp",
+    name: "Namrata Bharat Juwatkar",
+    namePending: false,
+    organization: "Consulate General of Japan in Mumbai",
+    designation: "Visa and Consular Assistant",
+    location: "Mumbai, India",
+    width: 899,
+    height: 1599,
+    alt: "Portrait of SJA alumna Namrata Bharat Juwatkar, Visa and Consular Assistant at the Consulate General of Japan in Mumbai",
+  },
+  {
+    id: "alumni-02-queen-bee-capital",
+    order: 2,
+    image: "/images/sja/alumni/02_tokyo_queen_bee_capital_sales_marketing.webp",
+    name: null,
+    namePending: true,
+    organization: "Queen Bee Capital Co., Ltd., Tokyo, Japan",
+    designation: "Sales & Marketing Executive — SAP SD S/4HANA and AI Automation",
+    location: "Tokyo, Japan",
+    width: 1536,
+    height: 2048,
+    alt: "Portrait of SJA alumnus working as Sales & Marketing Executive at Queen Bee Capital Co., Ltd. in Tokyo, Japan",
+  },
+  {
+    id: "alumni-03-ncr-voyix",
+    order: 3,
+    image: "/images/sja/alumni/03_ncr_voyix_japanese_language_financial_analyst.webp",
+    name: null,
+    namePending: true,
+    organization: "NCR Voyix",
+    designation: "Japanese Language Financial Analyst",
+    width: 976,
+    height: 1088,
+    alt: "Portrait of SJA alumna working as Japanese Language Financial Analyst at NCR Voyix",
+  },
+  {
+    id: "alumni-04-ashwin-bolane",
+    order: 4,
+    image: "/images/sja/alumni/04_ashwin_bolane_global_engineer_cal_japan.webp",
+    name: "Ashwin Bolane",
+    namePending: false,
+    organization: "株式会社キャル (CAL Co., Ltd.), Japan",
+    designation: "Global Engineer",
+    location: "Japan",
+    width: 853,
+    height: 1280,
+    alt: "Portrait of SJA alumnus Ashwin Bolane, Global Engineer at CAL Co., Ltd. in Japan",
+  },
+  {
+    id: "alumni-05-vd-dia",
+    order: 5,
+    image: "/images/sja/alumni/05_vd_dia_sales_marketing_executive.webp",
+    name: null,
+    namePending: true,
+    organization: "VD DIA 株式会社",
+    designation: "Sales & Marketing Executive",
+    width: 852,
+    height: 1600,
+    alt: "Portrait of SJA alumnus working as Sales & Marketing Executive at VD DIA 株式会社",
+  },
+];

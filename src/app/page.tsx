@@ -4,8 +4,9 @@ import { CourseLevelsSection } from "@/components/home/CourseLevelsSection";
 import { WhyChooseSection } from "@/components/home/WhyChooseSection";
 import { StatsSection } from "@/components/home/StatsSection";
 import { FounderSection } from "@/components/home/FounderSection";
+import { AlumniSection } from "@/components/alumni/AlumniSection";
 import { AchievementsPreviewSection } from "@/components/home/AchievementsPreviewSection";
-import { TestimonialsSection } from "@/components/home/TestimonialsSection";
+import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { EventsPreviewSection } from "@/components/home/EventsPreviewSection";
 import { AdmissionsBannerSection } from "@/components/home/AdmissionsBannerSection";
 import { FinalCtaSection } from "@/components/home/FinalCtaSection";
@@ -19,8 +20,9 @@ export default function HomePage() {
       <WhyChooseSection />
       <StatsSection />
       <FounderSection />
+      <AlumniSection />
       <AchievementsPreviewSection />
-      <TestimonialsSection />
+      <ReviewsSection mode="homepage" />
       <EventsPreviewSection />
       <AdmissionsBannerSection />
       <FinalCtaSection />

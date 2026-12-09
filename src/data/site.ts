@@ -44,7 +44,9 @@ export const SITE_CONFIG = {
     email: "supriyasjapacademy@gmail.com",
     regionLabel: "Kalyan West, Maharashtra (Online & Offline)",
     addressNote:
-      "Flower Valley Society, Fairy Tale Building, 2nd Floor, Shop No. 104, Khadakpada, Kalyan West",
+      "Second Floor, Khadakpada, Flower Valley, Fairy Tale Building, Shop No. 102, Kalyan, Maharashtra 421301, India.",
+    googleMapsUrl:
+      "https://www.google.com/maps/place/Supriya's+Japanese+Academy/@19.2550857,73.1385655,17z/data=!3m2!4b1!5s0x3be79686abe11a79:0x6674c1ecfa3e16ae!4m6!3m5!1s0x3be797bee6416d03:0xfd1783bb9d9962c!8m2!3d19.2550807!4d73.1411404!16s%2Fg%2F11lkzshrmb?entry=ttu",
     learningModes: ["Online Live Classes", "Offline Classroom Sessions"],
   },
   social: {

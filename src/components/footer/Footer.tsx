@@ -108,7 +108,20 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-sakura" />
-                <span>{SITE_CONFIG.contact.addressNote}</span>
+                <div className="space-y-1">
+                  <p className="font-medium text-soft-white">
+                    Supriya’s Japanese Academy
+                  </p>
+                  <p>{SITE_CONFIG.contact.addressNote}</p>
+                  <a
+                    href={SITE_CONFIG.contact.googleMapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block text-xs text-sakura hover:underline underline-offset-4"
+                  >
+                    Directions on Google Maps →
+                  </a>
+                </div>
               </li>
             </ul>
 

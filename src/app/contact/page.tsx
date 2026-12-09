@@ -69,11 +69,22 @@ export default function ContactPage() {
 
                   <div className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-crimson" />
-                    <div>
+                    <div className="space-y-1">
                       <p className="font-medium text-ink">Class Address</p>
+                      <p className="font-medium text-ink/90">
+                        Supriya’s Japanese Academy
+                      </p>
                       <p className="leading-relaxed">
                         {SITE_CONFIG.contact.addressNote}
                       </p>
+                      <a
+                        href={SITE_CONFIG.contact.googleMapsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 pt-0.5 text-xs font-medium text-crimson hover:underline underline-offset-4"
+                      >
+                        Get Directions on Google Maps →
+                      </a>
                     </div>
                   </div>
                 </div>
