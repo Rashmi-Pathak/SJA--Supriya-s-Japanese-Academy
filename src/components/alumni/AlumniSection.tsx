@@ -92,11 +92,11 @@ export function AlumniSection({ showFullPageLink = true }: AlumniSectionProps) {
         {/* Single-Row Uniform Carousel Across All Screen Sizes */}
         <div>
           <div className="overflow-hidden" ref={emblaRef}>
-            <div className="flex gap-6">
+            <div className="-ml-6 flex">
               {ALUMNI_PROFILES.map((profile) => (
                 <div
                   key={profile.id}
-                  className="min-w-0 flex-[0_0_100%] sm:flex-[0_0_calc(50%-12px)] lg:flex-[0_0_calc(33.333%-16px)]"
+                  className="min-w-0 flex-[0_0_100%] pl-6 sm:flex-[0_0_50%] lg:flex-[0_0_33.333%]"
                 >
                   <AlumniCard profile={profile} variant="standard" />
                 </div>

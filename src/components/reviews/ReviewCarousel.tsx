@@ -59,11 +59,11 @@ export function ReviewCarousel({ reviews }: ReviewCarouselProps) {
       onBlurCapture={() => setIsPaused(false)}
     >
       <div className="overflow-hidden" ref={emblaRef}>
-        <div className="flex gap-6">
+        <div className="-ml-6 flex">
           {reviews.map((review) => (
             <div
               key={review.id}
-              className="min-w-0 flex-[0_0_100%] md:flex-[0_0_calc(50%-12px)] lg:flex-[0_0_calc(33.333%-16px)]"
+              className="min-w-0 flex-[0_0_100%] pl-6 md:flex-[0_0_50%] lg:flex-[0_0_33.333%]"
             >
               <ReviewCard review={review} />
             </div>
