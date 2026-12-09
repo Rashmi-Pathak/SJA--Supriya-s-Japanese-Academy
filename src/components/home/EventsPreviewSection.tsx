@@ -10,38 +10,23 @@ import { JapaneseText } from "@/components/editorial/JapaneseText";
 import { PaperTexture } from "@/components/editorial/PaperTexture";
 import { SJA_IMAGES } from "@/data/sja-image-map";
 
-const PREVIEW_EVENTS = [
+const PREVIEW_EVENT_PHOTOS = [
+  ...SJA_IMAGES.homepage.eventsPreview,
   {
-    title: "Japanese Calligraphy Activity",
-    category: "Cultural Workshop",
-    venue: "SJA Classroom",
-    description:
-      "Hands-on Japanese brush-stroke and calligraphy sessions introducing students to the art behind Kanji.",
-    asset: SJA_IMAGES.homepage.eventsPreview[0],
+    src: "/images/sja/events/event-whatsapp-01.jpeg",
+    alt: "SJA students and Japanese visitors posing together in the decorated classroom",
   },
   {
-    title: "Cultural Workshop Group Activity",
-    category: "Workshops",
-    venue: "SJA Community",
-    description:
-      "Interactive group workshops celebrating Japanese crafts, etiquette, and collaborative learning.",
-    asset: SJA_IMAGES.homepage.eventsPreview[1],
+    src: "/images/sja/events/event-whatsapp-02.jpeg",
+    alt: "Japanese guests welcomed with traditional shawls and hospitality at SJA",
   },
   {
-    title: "Traditional Cultural Celebration",
-    category: "Cultural Celebrations",
-    venue: "Academy Event",
-    description:
-      "Students coming together in coordinated traditional attire to experience Japanese culture firsthand.",
-    asset: SJA_IMAGES.homepage.eventsPreview[2],
+    src: "/images/sja/events/event-whatsapp-03.jpeg",
+    alt: "Native Japanese sensei leading an interactive classroom session at SJA",
   },
   {
-    title: "Student Stage Performance",
-    category: "Stage Showcase",
-    venue: "Academy Stage",
-    description:
-      "Performances and cultural presentations building confidence beyond the classroom.",
-    asset: SJA_IMAGES.homepage.eventsPreview[3],
+    src: "/images/sja/events/event-whatsapp-04.jpeg",
+    alt: "Supriya Dhatrak and students welcoming Japanese guests with a floral bouquet",
   },
 ];
 
@@ -52,7 +37,7 @@ export function EventsPreviewSection() {
         <ScrollReveal className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl space-y-3">
             <div className="flex items-center gap-2">
-              <SectionLabel>Culture & Community</SectionLabel>
+              <SectionLabel>Culture &amp; Community</SectionLabel>
               <span className="text-crimson/50">·</span>
               <JapaneseText
                 jp="文化体験"
@@ -72,36 +57,28 @@ export function EventsPreviewSection() {
             href="/events"
             className="inline-flex items-center gap-2 text-sm font-medium text-crimson hover:underline underline-offset-4"
           >
-            See All Events & Workshops
+            See All Events &amp; Workshops
             <ArrowRight className="h-4 w-4" />
           </Link>
         </ScrollReveal>
 
-        {/* Asymmetrical Scrapbook Grid */}
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-12">
-          {PREVIEW_EVENTS.map((event, idx) => {
-            const colSpan =
-              idx === 0 || idx === 3 ? "md:col-span-7" : "md:col-span-5";
-            const aspectClass =
-              idx === 0 || idx === 3 ? "aspect-[4/3]" : "aspect-square";
-            return (
-              <ScrollReveal key={event.title} delay={idx * 0.08} className={colSpan}>
-                <div className="group flex h-full flex-col overflow-hidden rounded-sm border border-border-warm bg-soft-white p-3 sm:p-4 shadow-sm transition-all hover:-translate-y-1 hover:shadow-md">
-                  <div
-                    className={`relative w-full overflow-hidden rounded-sm bg-paper ${aspectClass}`}
-                  >
-                    <Image
-                      src={event.asset.src}
-                      alt={event.asset.alt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 55vw"
-                      className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                    />
-                  </div>
+        {/* Balanced 8-Photo Editorial Grid */}
+        <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {PREVIEW_EVENT_PHOTOS.map((asset, idx) => (
+            <ScrollReveal key={asset.src} delay={idx * 0.05}>
+              <div className="group flex h-full flex-col overflow-hidden rounded-sm border border-border-warm bg-soft-white p-2.5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md motion-reduce:transition-none motion-reduce:hover:translate-y-0">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-sm bg-paper">
+                  <Image
+                    src={asset.src}
+                    alt={asset.alt}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  />
                 </div>
-              </ScrollReveal>
-            );
-          })}
+              </div>
+            </ScrollReveal>
+          ))}
         </div>
 
         <div className="mt-8 text-center">

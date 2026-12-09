@@ -45,8 +45,8 @@ export const IMAGES = {
       alt: "JLPT N1 Advanced Mastery course visual with Kinkaku-ji pavilion and Mount Fuji",
     },
     customized: {
-      src: "/images/courses/n2.jpg",
-      alt: "Serene Japanese architectural study space for customized learning",
+      src: "/images/courses/customized.jpg",
+      alt: "Customized Japanese Courses — JLPT Preparation, Business Japanese, and Conversation & Travel Japanese",
     },
   },
   founder: {

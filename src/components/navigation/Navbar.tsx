@@ -17,6 +17,25 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileCoursesOpen, setMobileCoursesOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const closeTimeoutRef = useRef<number | null>(null);
+
+  const openCoursesMenu = () => {
+    if (closeTimeoutRef.current !== null) {
+      window.clearTimeout(closeTimeoutRef.current);
+      closeTimeoutRef.current = null;
+    }
+    setCoursesOpen(true);
+  };
+
+  const scheduleCloseCoursesMenu = () => {
+    if (closeTimeoutRef.current !== null) {
+      window.clearTimeout(closeTimeoutRef.current);
+    }
+    closeTimeoutRef.current = window.setTimeout(() => {
+      setCoursesOpen(false);
+      closeTimeoutRef.current = null;
+    }, 150);
+  };
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -100,8 +119,8 @@ export function Navbar() {
                   key={item.href}
                   ref={dropdownRef}
                   className="relative"
-                  onMouseEnter={() => setCoursesOpen(true)}
-                  onMouseLeave={() => setCoursesOpen(false)}
+                  onMouseEnter={openCoursesMenu}
+                  onMouseLeave={scheduleCloseCoursesMenu}
                 >
                   <button
                     type="button"
@@ -131,8 +150,9 @@ export function Navbar() {
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: 8 }}
                         transition={{ duration: 0.2, ease: "easeOut" }}
-                        className="absolute left-1/2 top-full z-50 mt-2 w-[620px] -translate-x-1/2 rounded-sm border border-border-warm bg-soft-white p-5 shadow-xl"
+                        className="absolute left-1/2 top-full z-50 w-[620px] -translate-x-1/2 pt-2"
                       >
+                        <div className="rounded-sm border border-border-warm bg-soft-white p-5 shadow-xl">
                         <div className="mb-3 flex items-center justify-between border-b border-border-warm pb-2.5">
                           <div>
                             <p className="font-label text-[10px] font-semibold uppercase tracking-[0.16em] text-crimson">
@@ -179,6 +199,7 @@ export function Navbar() {
                               </span>
                             </Link>
                           ))}
+                        </div>
                         </div>
                       </motion.div>
                     )}

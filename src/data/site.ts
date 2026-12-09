@@ -67,7 +67,7 @@ export const SITE_CONFIG = {
       note: "Existing website figure",
     },
     {
-      value: 86,
+      value: 103,
       suffix: "",
       label: "Countries for JLPT Test",
       note: "JLPT global reach",
