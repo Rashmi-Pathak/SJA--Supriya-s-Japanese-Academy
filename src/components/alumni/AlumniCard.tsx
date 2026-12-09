@@ -31,7 +31,10 @@ export function AlumniCard({
           alt={profile.alt}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+          className={cn(
+            "object-cover transition-transform duration-500 group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100",
+            profile.objectPositionClass ?? "object-top"
+          )}
         />
       </div>
 

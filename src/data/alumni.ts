@@ -10,6 +10,7 @@ export interface AlumniProfile {
   quote?: string;
   width: number;
   height: number;
+  objectPositionClass?: string;
   alt: string;
 }
 
@@ -39,6 +40,7 @@ export const ALUMNI_PROFILES: AlumniProfile[] = [
     location: "Mumbai, India",
     width: 899,
     height: 1599,
+    objectPositionClass: "object-[50%_62%]",
     alt: "Portrait of SJA alumna Namrata Bharat Juwatkar, Visa and Consular Assistant at the Consulate General of Japan in Mumbai",
   },
   {
@@ -52,6 +54,7 @@ export const ALUMNI_PROFILES: AlumniProfile[] = [
     location: "Tokyo, Japan",
     width: 1536,
     height: 2048,
+    objectPositionClass: "object-center",
     alt: "Portrait of SJA alumnus working as Sales & Marketing Executive at Queen Bee Capital Co., Ltd. in Tokyo, Japan",
   },
   {
@@ -89,6 +92,7 @@ export const ALUMNI_PROFILES: AlumniProfile[] = [
     designation: "Sales & Marketing Executive",
     width: 852,
     height: 1600,
+    objectPositionClass: "object-[50%_62%]",
     alt: "Portrait of SJA alumnus working as Sales & Marketing Executive at VD DIA 株式会社",
   },
 ];
