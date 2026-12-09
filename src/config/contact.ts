@@ -1,9 +1,8 @@
 /**
  * Centralized WhatsApp contact configuration.
- * Currently set to the temporary testing number (+91 99874 72292).
- * Update WHATSAPP_NUMBER here when switching to the academy's permanent number.
+ * Official academy WhatsApp number: +91 97029 54888.
  */
-export const WHATSAPP_NUMBER = "919987472292";
+export const WHATSAPP_NUMBER = "919702954888";
 
 export function buildWhatsAppUrl(message: string): string {
   const encodedMessage = encodeURIComponent(message);

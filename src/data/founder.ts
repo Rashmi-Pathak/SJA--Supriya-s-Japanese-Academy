@@ -17,6 +17,8 @@ export const FOUNDER_DATA = {
   role: "Founder & Director, Supriya’s Japanese Academy",
   descriptors: [
     "Japanese Language Educator",
+    "Translator",
+    "Interpreter",
     "Consular Services Specialist",
     "Visa Advisor",
     "M.A. in Japanese Language",

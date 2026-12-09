@@ -78,8 +78,13 @@ export default function AchievementsPage() {
           </h1>
           <EditorialDivider accent className="max-w-xs" />
           <p className="text-base sm:text-lg leading-relaxed text-ink/80">
-            Celebrating JLPT certificate milestones, trophy recognition, and
-            shared classroom achievements at Supriya&apos;s Japanese Academy.
+            At Supriya’s Japanese Academy, excellence goes beyond the classroom!
+            Our students have proudly represented us at the national level,
+            winning accolades and bringing home prestigious prizes at various
+            competitions. We believe in providing every student with a platform
+            to showcase their talent, build confidence, and achieve their full
+            potential. We don’t just teach Japanese; we inspire our students to
+            excel, compete, and shine!
           </p>
         </div>
       </header>
