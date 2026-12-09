@@ -13,11 +13,33 @@ import { cn } from "@/lib/utils";
 export function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
   const [coursesOpen, setCoursesOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
   const [mobileCoursesOpen, setMobileCoursesOpen] = useState(false);
+  const aboutDropdownRef = useRef<HTMLDivElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const aboutCloseTimeoutRef = useRef<number | null>(null);
   const closeTimeoutRef = useRef<number | null>(null);
+
+  const openAboutMenu = () => {
+    if (aboutCloseTimeoutRef.current !== null) {
+      window.clearTimeout(aboutCloseTimeoutRef.current);
+      aboutCloseTimeoutRef.current = null;
+    }
+    setAboutOpen(true);
+  };
+
+  const scheduleCloseAboutMenu = () => {
+    if (aboutCloseTimeoutRef.current !== null) {
+      window.clearTimeout(aboutCloseTimeoutRef.current);
+    }
+    aboutCloseTimeoutRef.current = window.setTimeout(() => {
+      setAboutOpen(false);
+      aboutCloseTimeoutRef.current = null;
+    }, 150);
+  };
 
   const openCoursesMenu = () => {
     if (closeTimeoutRef.current !== null) {
@@ -45,12 +67,19 @@ export function Navbar() {
   }, []);
 
   const closeMenus = () => {
+    setAboutOpen(false);
     setCoursesOpen(false);
     setMobileOpen(false);
   };
 
   useEffect(() => {
     function handleOutside(e: MouseEvent) {
+      if (
+        aboutDropdownRef.current &&
+        !aboutDropdownRef.current.contains(e.target as Node)
+      ) {
+        setAboutOpen(false);
+      }
       if (
         dropdownRef.current &&
         !dropdownRef.current.contains(e.target as Node)
@@ -60,6 +89,7 @@ export function Navbar() {
     }
     function handleEsc(e: KeyboardEvent) {
       if (e.key === "Escape") {
+        setAboutOpen(false);
         setCoursesOpen(false);
         setMobileOpen(false);
       }
@@ -111,7 +141,90 @@ export function Navbar() {
             const isActive =
               item.href === "/"
                 ? pathname === "/"
+                : "hasAboutDropdown" in item && item.hasAboutDropdown
+                ? pathname.startsWith("/about") || pathname.startsWith("/founder")
                 : pathname.startsWith(item.href);
+
+            if ("hasAboutDropdown" in item && item.hasAboutDropdown) {
+              return (
+                <div
+                  key={item.href}
+                  ref={aboutDropdownRef}
+                  className="relative"
+                  onMouseEnter={openAboutMenu}
+                  onMouseLeave={scheduleCloseAboutMenu}
+                >
+                  <button
+                    type="button"
+                    aria-expanded={aboutOpen}
+                    onClick={() => setAboutOpen((prev) => !prev)}
+                    className={cn(
+                      "inline-flex items-center gap-1 rounded-sm px-2.5 py-2 text-[13.5px] font-medium transition-colors",
+                      isActive
+                        ? "text-crimson"
+                        : "text-ink/85 hover:text-crimson"
+                    )}
+                  >
+                    {item.label}
+                    <ChevronDown
+                      className={cn(
+                        "h-3.5 w-3.5 transition-transform duration-200",
+                        aboutOpen && "rotate-180"
+                      )}
+                    />
+                  </button>
+
+                  <AnimatePresence>
+                    {aboutOpen && (
+                      <motion.div
+                        initial={{ opacity: 0, y: 8 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: 8 }}
+                        transition={{ duration: 0.2, ease: "easeOut" }}
+                        className="absolute left-1/2 top-full z-50 w-64 -translate-x-1/2 pt-2"
+                      >
+                        <div className="rounded-sm border border-border-warm bg-soft-white p-2.5 shadow-xl space-y-1">
+                          <Link
+                            href="/about"
+                            onClick={closeMenus}
+                            className={cn(
+                              "block rounded-sm px-3 py-2.5 transition-colors hover:bg-paper",
+                              pathname === "/about"
+                                ? "text-crimson"
+                                : "text-ink hover:text-crimson"
+                            )}
+                          >
+                            <p className="font-serif text-base font-semibold leading-none">
+                              About Us
+                            </p>
+                            <p className="mt-1 text-xs text-ink/65">
+                              Academy story &amp; learning ethos
+                            </p>
+                          </Link>
+                          <Link
+                            href="/founder"
+                            onClick={closeMenus}
+                            className={cn(
+                              "block rounded-sm px-3 py-2.5 transition-colors hover:bg-paper",
+                              pathname === "/founder"
+                                ? "text-crimson"
+                                : "text-ink hover:text-crimson"
+                            )}
+                          >
+                            <p className="font-serif text-base font-semibold leading-none">
+                              Founder
+                            </p>
+                            <p className="mt-1 text-xs text-ink/65">
+                              Meet Supriya Dhatrak
+                            </p>
+                          </Link>
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+              );
+            }
 
             if ("hasDropdown" in item && item.hasDropdown) {
               return (
@@ -269,6 +382,44 @@ export function Navbar() {
               className="mx-auto flex max-h-[calc(100dvh-4rem)] max-w-7xl flex-col gap-1 overflow-y-auto px-4 py-5 sm:px-6"
             >
               {NAV_LINKS.map((item) => {
+                if ("hasAboutDropdown" in item && item.hasAboutDropdown) {
+                  return (
+                    <div key={item.href} className="border-b border-border-warm/60 py-1">
+                      <button
+                        type="button"
+                        onClick={() => setMobileAboutOpen((prev) => !prev)}
+                        className="flex w-full items-center justify-between py-2.5 text-left text-base font-medium text-ink"
+                      >
+                        <span>{item.label}</span>
+                        <ChevronDown
+                          className={cn(
+                            "h-4 w-4 text-crimson transition-transform",
+                            mobileAboutOpen && "rotate-180"
+                          )}
+                        />
+                      </button>
+                      {mobileAboutOpen && (
+                        <div className="mb-2 ml-3 flex flex-col gap-1.5 border-l border-crimson/30 pl-3">
+                          <Link
+                            href="/about"
+                            onClick={closeMenus}
+                            className="py-1 text-sm text-ink/85 hover:text-crimson"
+                          >
+                            About Us
+                          </Link>
+                          <Link
+                            href="/founder"
+                            onClick={closeMenus}
+                            className="py-1 text-sm text-ink/85 hover:text-crimson"
+                          >
+                            Founder
+                          </Link>
+                        </div>
+                      )}
+                    </div>
+                  );
+                }
+
                 if ("hasDropdown" in item && item.hasDropdown) {
                   return (
                     <div key={item.href} className="border-b border-border-warm/60 py-1">

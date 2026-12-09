@@ -103,13 +103,13 @@ export const SITE_CONFIG = {
 
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
+  { label: "About", href: "/about", hasAboutDropdown: true },
   { label: "Courses", href: "/courses", hasDropdown: true },
   { label: "Achievements", href: "/achievements" },
   { label: "Alumni & Reviews", href: "/alumni-reviews" },
   { label: "Events & Workshops", href: "/events" },
   { label: "Gallery", href: "/gallery" },
-  { label: "Founder", href: "/founder" },
+  { label: "Contact", href: "/contact" },
 ] as const;
 
 export function getWhatsAppUrl(customMessage?: string) {
