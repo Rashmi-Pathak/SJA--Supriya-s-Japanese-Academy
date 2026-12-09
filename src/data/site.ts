@@ -109,7 +109,7 @@ export const NAV_LINKS = [
   { label: "Alumni & Reviews", href: "/alumni-reviews" },
   { label: "Events & Workshops", href: "/events" },
   { label: "Gallery", href: "/gallery" },
-  { label: "Contact", href: "/contact" },
+  { label: "Founder", href: "/founder" },
 ] as const;
 
 export function getWhatsAppUrl(customMessage?: string) {
