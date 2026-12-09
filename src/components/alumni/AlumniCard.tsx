@@ -43,9 +43,7 @@ export function AlumniCard({
         <div className="space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="inline-block rounded-sm bg-paper px-2.5 py-1 font-label text-[10px] font-semibold uppercase tracking-[0.14em] text-crimson">
-              {profile.name && !profile.namePending
-                ? "SJA Alumni"
-                : "Global Career Path"}
+              {profile.jlptLevel ?? "SJA Alumni"}
             </span>
             {profile.location && (
               <span className="inline-flex items-center gap-1 text-xs text-ink/60">
