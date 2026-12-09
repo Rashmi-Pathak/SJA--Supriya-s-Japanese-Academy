@@ -26,6 +26,7 @@ export function AlumniSection({ showFullPageLink = true }: AlumniSectionProps) {
   });
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [snapCount, setSnapCount] = useState(ALUMNI_PROFILES.length);
+  const [isPaused, setIsPaused] = useState(false);
 
   const onSelect = useCallback(() => {
     if (!emblaApi) return;
@@ -42,6 +43,21 @@ export function AlumniSection({ showFullPageLink = true }: AlumniSectionProps) {
       emblaApi.off("reInit", onSelect);
     };
   }, [emblaApi, onSelect]);
+
+  // Continuous auto-advance (pauses on hover/focus and respects reduced motion)
+  useEffect(() => {
+    if (!emblaApi || isPaused) return;
+    const prefersReducedMotion =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReducedMotion) return;
+
+    const timer = window.setInterval(() => {
+      emblaApi.scrollNext();
+    }, 3400);
+
+    return () => window.clearInterval(timer);
+  }, [emblaApi, isPaused]);
 
   return (
     <PaperTexture variant="ivory" className="border-b border-border-warm">
@@ -90,7 +106,12 @@ export function AlumniSection({ showFullPageLink = true }: AlumniSectionProps) {
         <EditorialDivider className="my-8 sm:my-10" />
 
         {/* Single-Row Uniform Carousel Across All Screen Sizes */}
-        <div>
+        <div
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+          onFocusCapture={() => setIsPaused(true)}
+          onBlurCapture={() => setIsPaused(false)}
+        >
           <div className="overflow-hidden" ref={emblaRef}>
             <div className="-ml-6 flex">
               {ALUMNI_PROFILES.map((profile) => (
