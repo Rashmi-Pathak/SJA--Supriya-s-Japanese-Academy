@@ -84,6 +84,10 @@ export function FounderSection() {
               <p className="font-serif text-xl italic text-ink/90">
                 &ldquo;{FOUNDER_DATA.philosophy.mission}&rdquo;
               </p>
+              <p className="rounded-sm border border-border-warm bg-soft-white/85 px-4 py-2.5 text-sm text-ink/80">
+                <span className="font-semibold text-crimson">Open to Freelancing:</span>{" "}
+                Available for Japanese translation, interpretation, and cross-cultural language assignments.
+              </p>
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-6 pt-4 border-t border-border-warm">

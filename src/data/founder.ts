@@ -22,7 +22,10 @@ export const FOUNDER_DATA = {
     "Consular Services Specialist",
     "Visa Advisor",
     "M.A. in Japanese Language",
+    "Open to Freelancing (Translation & Interpretation)",
   ],
+  freelanceNote:
+    "Open to Freelancing: Available for Japanese translation, interpretation, and cross-cultural language assignments.",
   greeting: "Minasan, Konnichiwa!",
   heroTitle: "Meet Supriya Dhatrak",
   heroSubtitle: "Founder & Director, Supriya’s Japanese Academy",

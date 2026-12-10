@@ -81,6 +81,11 @@ export function FounderHero() {
               {FOUNDER_DATA.heroIntro}
             </p>
 
+            <p className="rounded-sm border border-border-warm bg-soft-white/85 px-4 py-3 text-sm font-medium text-ink/85">
+              <span className="text-crimson font-semibold">Freelance Availability:</span>{" "}
+              {FOUNDER_DATA.freelanceNote.replace("Open to Freelancing: ", "")}
+            </p>
+
             <div className="flex flex-wrap gap-4 pt-2">
               <Link
                 href="/admissions"
